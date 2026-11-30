@@ -34,7 +34,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-108/",
-      "retrievedAt": "2026-11-29T17:53:36.858Z",
+      "retrievedAt": "2026-11-30T22:37:37.944Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -89,7 +89,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/farm-community-volunteer-days-27-67/",
-      "retrievedAt": "2026-11-29T17:53:36.841Z",
+      "retrievedAt": "2026-11-30T22:37:38.028Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -142,7 +142,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-03-1800-members-holiday-workshop-kumiko-with-resobox/",
-      "retrievedAt": "2026-11-29T17:53:39.193Z",
+      "retrievedAt": "2026-11-30T22:37:40.040Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -195,7 +195,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1000-free-first-friday/",
-      "retrievedAt": "2026-11-29T17:53:39.767Z",
+      "retrievedAt": "2026-11-30T22:37:40.200Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -248,7 +248,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1130-center-of-attention-akari/",
-      "retrievedAt": "2026-11-29T17:53:39.308Z",
+      "retrievedAt": "2026-11-30T22:37:40.857Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -301,7 +301,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1300-tour-publico-museum-tour-in-spanish/",
-      "retrievedAt": "2026-11-29T17:53:39.866Z",
+      "retrievedAt": "2026-11-30T22:37:40.841Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -354,7 +354,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1430-gallery-kit/",
-      "retrievedAt": "2026-11-29T17:53:40.551Z",
+      "retrievedAt": "2026-11-30T22:37:40.248Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -407,7 +407,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
-      "retrievedAt": "2026-11-29T17:53:35.716Z",
+      "retrievedAt": "2026-11-30T22:37:36.054Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -460,7 +460,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1100-open-studio-shape-to-pattern/",
-      "retrievedAt": "2026-11-29T17:53:39.553Z",
+      "retrievedAt": "2026-11-30T22:37:40.636Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -513,7 +513,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1500-%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%a7%e3%81%ae%e3%83%84%e3%82%a2%e3%83%bc-museum-tour-in-japanese/",
-      "retrievedAt": "2026-11-29T17:53:40.564Z",
+      "retrievedAt": "2026-11-30T22:37:41.346Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -537,7 +537,7 @@
     "id": "qc_865487fd70e3c791",
     "slug": "gallery-kit-2026-12-06",
     "title": "Gallery Kit",
-    "description": "Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas.",
+    "description": "Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas. In this session, explore No Ordinary Light: Akari at 75 and create your own drawing inspired by Noguchi’s light sculptures.",
     "startDate": "2026-12-06T15:00:00.000Z",
     "endDate": "2026-12-06T17:00:00.000Z",
     "timezone": "America/New_York",
@@ -566,11 +566,11 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-06-1100-gallery-kit/",
-      "retrievedAt": "2026-11-29T17:53:40.629Z",
+      "retrievedAt": "2026-11-30T22:37:41.805Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
-    "answerSummary": "Gallery Kit is happening Sunday, December 6 at 10:00 AM at The Noguchi Museum in Long Island City, Queens. Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas.",
+    "answerSummary": "Gallery Kit is happening Sunday, December 6 at 10:00 AM at The Noguchi Museum in Long Island City, Queens. Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas. In this session",
     "faqs": [
       {
         "question": "When is Gallery Kit?",
@@ -619,7 +619,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/day-without-art-2026-seeds-in-a-dying-colony/",
-      "retrievedAt": "2026-11-29T17:53:24.438Z",
+      "retrievedAt": "2026-11-30T22:37:24.048Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -673,7 +673,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/printmaking-workshop-a-new-new-yorkers-program-12-06-2026/",
-      "retrievedAt": "2026-11-29T17:53:24.255Z",
+      "retrievedAt": "2026-11-30T22:37:24.227Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -728,7 +728,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/winter-wonder-2026/",
-      "retrievedAt": "2026-11-29T17:53:37.183Z",
+      "retrievedAt": "2026-11-30T22:37:38.152Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -783,7 +783,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-107/",
-      "retrievedAt": "2026-11-29T17:53:37.141Z",
+      "retrievedAt": "2026-11-30T22:37:38.135Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -836,7 +836,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-12-2026/",
-      "retrievedAt": "2026-11-29T17:53:24.157Z",
+      "retrievedAt": "2026-11-30T22:37:24.069Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -889,7 +889,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-13-1030-art-for-families-relationships/",
-      "retrievedAt": "2026-11-29T17:53:40.736Z",
+      "retrievedAt": "2026-11-30T22:37:41.465Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -942,7 +942,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
-      "retrievedAt": "2026-11-29T17:53:23.897Z",
+      "retrievedAt": "2026-11-30T22:37:23.905Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -997,7 +997,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-106/",
-      "retrievedAt": "2026-11-29T17:53:37.214Z",
+      "retrievedAt": "2026-11-30T22:37:37.999Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W51",
@@ -1052,7 +1052,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-105/",
-      "retrievedAt": "2026-11-29T17:53:37.172Z",
+      "retrievedAt": "2026-11-30T22:37:38.165Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1105,7 +1105,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-21-1930-drawing-from-a-distance/",
-      "retrievedAt": "2026-11-29T17:53:40.863Z",
+      "retrievedAt": "2026-11-30T22:37:41.619Z",
       "method": "html"
     },
     "weekKey": "2026-W52",
@@ -1159,7 +1159,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/christmas-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-11-29T17:53:37.246Z",
+      "retrievedAt": "2026-11-30T22:37:38.081Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1214,7 +1214,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-104/",
-      "retrievedAt": "2026-11-29T17:53:36.979Z",
+      "retrievedAt": "2026-11-30T22:37:38.112Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1268,7 +1268,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/new-years-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-11-29T17:53:37.084Z",
+      "retrievedAt": "2026-11-30T22:37:38.128Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1322,7 +1322,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/from-joy-to-justice-celebrating-community-at-january-family-day-legal-aid-society/",
-      "retrievedAt": "2026-11-29T17:53:24.223Z",
+      "retrievedAt": "2026-11-30T22:37:24.113Z",
       "method": "html"
     },
     "weekKey": "2027-W02",
@@ -1376,7 +1376,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-24/",
-      "retrievedAt": "2026-11-29T17:53:37.198Z",
+      "retrievedAt": "2026-11-30T22:37:38.190Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -1431,7 +1431,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/martin-luther-king-jr-day-garden-is-open-3-4/",
-      "retrievedAt": "2026-11-29T17:53:37.272Z",
+      "retrievedAt": "2026-11-30T22:37:38.212Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W03",
@@ -1487,7 +1487,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/farm-cooking-workshop-preserving-elderberries-2/",
-      "retrievedAt": "2026-11-29T17:53:37.289Z",
+      "retrievedAt": "2026-11-30T22:37:38.236Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W03",
