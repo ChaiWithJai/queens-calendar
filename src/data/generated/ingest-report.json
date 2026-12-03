@@ -1,61 +1,50 @@
 {
-  "generatedAt": "2026-11-30T22:37:46.951Z",
+  "generatedAt": "2026-12-03T11:38:38.839Z",
   "catalogStatus": "fresh",
   "sources": [
     {
       "id": "queens-museum",
       "name": "Queens Museum",
-      "status": "ok",
-      "discovered": 20,
-      "accepted": 5,
-      "rejected": 15,
-      "rejections": [
-        {
-          "link": "https://queensmuseum.org/event/world-aids-day-intervention-interpretation-station-2026/",
-          "reasons": [
-            "could not extract title/date from page"
-          ]
-        },
-        {
-          "link": "https://queensmuseum.org/event/queens-museum-holiday-market-2026/",
-          "reasons": [
-            "could not extract title/date from page"
-          ]
-        },
-        {
-          "link": "https://queensmuseum.org/event/day-of-the-dead-celebration-crossing-dreams-celebracion-de-dia-de-muertos-cruzando-ensuenos-2026/",
-          "reasons": [
-            "outside rolling publication window (2026-11-07T16:00:00.000Z)"
-          ]
-        },
-        {
-          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-15-2026/",
-          "reasons": [
-            "outside rolling publication window (2026-11-15T15:30:00.000Z)"
-          ]
-        },
-        {
-          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-14-2026/",
-          "reasons": [
-            "outside rolling publication window (2026-11-14T15:30:00.000Z)"
-          ]
-        }
+      "status": "failed",
+      "discovered": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "rejections": [],
+      "errors": [
+        "No matching event detail links discovered"
       ],
-      "errors": [],
-      "durationMs": 1484
+      "durationMs": 240
     },
     {
       "id": "city-parks-foundation",
       "name": "City Parks Foundation",
       "status": "ok",
-      "discovered": 52,
-      "accepted": 2,
-      "rejected": 51,
+      "discovered": 25,
+      "accepted": 5,
+      "rejected": 21,
       "rejections": [
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-hunters-point-south-park-43/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-39/",
           "reasons": [
-            "outside rolling publication window (2026-10-29T14:00:00.000Z)"
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-ewen-park-31/",
+          "reasons": [
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-wolfes-pond-park-15/",
+          "reasons": [
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-henry-hudson-park-30/",
+          "reasons": [
+            "could not extract title/date from page"
           ]
         },
         {
@@ -63,28 +52,10 @@
           "reasons": [
             "could not extract title/date from page"
           ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-brust-park-9/",
-          "reasons": [
-            "could not extract title/date from page"
-          ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-36/",
-          "reasons": [
-            "could not extract title/date from page"
-          ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-hunters-point-south-park-44/",
-          "reasons": [
-            "outside rolling publication window (2026-11-07T14:30:00.000Z)"
-          ]
         }
       ],
       "errors": [],
-      "durationMs": 12315
+      "durationMs": 5165
     },
     {
       "id": "museum-moving-image",
@@ -97,7 +68,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "durationMs": 69
+      "durationMs": 122
     },
     {
       "id": "queens-public-library",
@@ -110,7 +81,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 288
+      "durationMs": 274
     },
     {
       "id": "flushing-town-hall",
@@ -123,7 +94,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 346
+      "durationMs": 531
     },
     {
       "id": "queens-botanical-garden",
@@ -134,18 +105,18 @@
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 659
+      "durationMs": 964
     },
     {
       "id": "noguchi-museum",
       "name": "The Noguchi Museum",
       "status": "ok",
-      "discovered": 10,
-      "accepted": 10,
+      "discovered": 13,
+      "accepted": 13,
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 3564
+      "durationMs": 4229
     },
     {
       "id": "socrates-sculpture-park",
@@ -158,7 +129,7 @@
       "errors": [
         "HTTP 404"
       ],
-      "durationMs": 708
+      "durationMs": 424
     },
     {
       "id": "queens-theatre",
@@ -171,13 +142,13 @@
       "errors": [
         "fetch failed"
       ],
-      "durationMs": 4436
+      "durationMs": 7974
     }
   ],
   "totals": {
-    "discovered": 94,
-    "accepted": 29,
-    "published": 28,
-    "rejected": 66
+    "discovered": 50,
+    "accepted": 30,
+    "published": 29,
+    "rejected": 21
   }
 }
