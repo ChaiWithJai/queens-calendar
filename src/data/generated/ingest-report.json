@@ -1,28 +1,69 @@
 {
-  "generatedAt": "2026-12-03T11:38:38.839Z",
+  "generatedAt": "2026-12-04T18:00:24.693Z",
   "catalogStatus": "fresh",
   "sources": [
     {
       "id": "queens-museum",
       "name": "Queens Museum",
-      "status": "failed",
-      "discovered": 0,
-      "accepted": 0,
-      "rejected": 0,
-      "rejections": [],
-      "errors": [
-        "No matching event detail links discovered"
+      "status": "ok",
+      "discovered": 20,
+      "accepted": 5,
+      "rejected": 15,
+      "rejections": [
+        {
+          "link": "https://queensmuseum.org/event/day-of-the-dead-celebration-crossing-dreams-celebracion-de-dia-de-muertos-cruzando-ensuenos-2026/",
+          "reasons": [
+            "outside rolling publication window (2026-11-07T16:00:00.000Z)"
+          ]
+        },
+        {
+          "link": "https://queensmuseum.org/event/world-aids-day-intervention-interpretation-station-2026/",
+          "reasons": [
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-15-2026/",
+          "reasons": [
+            "outside rolling publication window (2026-11-15T15:30:00.000Z)"
+          ]
+        },
+        {
+          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-14-2026/",
+          "reasons": [
+            "outside rolling publication window (2026-11-14T15:30:00.000Z)"
+          ]
+        },
+        {
+          "link": "https://queensmuseum.org/event/printmaking-workshop-a-new-new-yorkers-program-11-22-2026/",
+          "reasons": [
+            "outside rolling publication window (2026-11-22T18:00:00.000Z)"
+          ]
+        }
       ],
-      "durationMs": 240
+      "errors": [],
+      "durationMs": 1288
     },
     {
       "id": "city-parks-foundation",
       "name": "City Parks Foundation",
       "status": "ok",
-      "discovered": 25,
+      "discovered": 26,
       "accepted": 5,
-      "rejected": 21,
+      "rejected": 22,
       "rejections": [
+        {
+          "link": "https://cityparksfoundation.org/events/funk-flex-birthday-rb-picnic/",
+          "reasons": [
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-seth-low-playground-bealin-square-50/",
+          "reasons": [
+            "could not extract title/date from page"
+          ]
+        },
         {
           "link": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-39/",
           "reasons": [
@@ -30,7 +71,7 @@
           ]
         },
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-ewen-park-31/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-franz-sigel-park-11/",
           "reasons": [
             "could not extract title/date from page"
           ]
@@ -40,22 +81,10 @@
           "reasons": [
             "could not extract title/date from page"
           ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-henry-hudson-park-30/",
-          "reasons": [
-            "could not extract title/date from page"
-          ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/funk-flex-birthday-rb-picnic/",
-          "reasons": [
-            "could not extract title/date from page"
-          ]
         }
       ],
       "errors": [],
-      "durationMs": 5165
+      "durationMs": 10875
     },
     {
       "id": "museum-moving-image",
@@ -68,7 +97,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "durationMs": 122
+      "durationMs": 50
     },
     {
       "id": "queens-public-library",
@@ -81,7 +110,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 274
+      "durationMs": 344
     },
     {
       "id": "flushing-town-hall",
@@ -94,7 +123,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 531
+      "durationMs": 395
     },
     {
       "id": "queens-botanical-garden",
@@ -105,18 +134,18 @@
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 964
+      "durationMs": 1211
     },
     {
       "id": "noguchi-museum",
       "name": "The Noguchi Museum",
       "status": "ok",
-      "discovered": 13,
-      "accepted": 13,
+      "discovered": 12,
+      "accepted": 12,
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 4229
+      "durationMs": 4716
     },
     {
       "id": "socrates-sculpture-park",
@@ -129,7 +158,7 @@
       "errors": [
         "HTTP 404"
       ],
-      "durationMs": 424
+      "durationMs": 577
     },
     {
       "id": "queens-theatre",
@@ -142,13 +171,13 @@
       "errors": [
         "fetch failed"
       ],
-      "durationMs": 7974
+      "durationMs": 5376
     }
   ],
   "totals": {
-    "discovered": 50,
-    "accepted": 30,
-    "published": 29,
-    "rejected": 21
+    "discovered": 70,
+    "accepted": 34,
+    "published": 33,
+    "rejected": 37
   }
 }
