@@ -1,217 +1,5 @@
 [
   {
-    "id": "qc_b91fde2c7d345e72",
-    "slug": "free-first-friday",
-    "title": "Free First Friday",
-    "description": "On the first Friday of every month, Museum admission is free. Advance reservations are not required.",
-    "startDate": "2026-12-04T14:00:00.000Z",
-    "endDate": "2026-12-04T16:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2019/09/The-Noguchi-Museum-Area-7-Photo-Nicholas-Knight-INFGM-ARS.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1000-free-first-friday/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1000-free-first-friday/",
-      "retrievedAt": "2026-12-04T18:00:16.069Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Free First Friday is happening Friday, December 4 at 9:00 AM at The Noguchi Museum in Long Island City, Queens. On the first Friday of every month, Museum admission is free. Advance reservations are not required.",
-    "faqs": [
-      {
-        "question": "When is Free First Friday?",
-        "answer": "Free First Friday starts Friday, December 4 at 9:00 AM."
-      },
-      {
-        "question": "Where is Free First Friday?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Free First Friday?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_0262c5da51b38141",
-    "slug": "center-of-attention-akari",
-    "title": "Center of Attention: Akari",
-    "description": "Join an extended conversation on Isamu Noguchi’s Akari light sculptures in the exhibition No Ordinary Light: Akari at 75. Advance registration is not required.",
-    "startDate": "2026-12-04T15:30:00.000Z",
-    "endDate": "2026-12-04T17:30:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2026/11/web-No-Ordinary-Light-Akari-at-75-Photo-Nicholas-Knight-1574.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1130-center-of-attention-akari/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1130-center-of-attention-akari/",
-      "retrievedAt": "2026-12-04T18:00:16.522Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Center of Attention: Akari is happening Friday, December 4 at 10:30 AM at The Noguchi Museum in Long Island City, Queens. Join an extended conversation on Isamu Noguchi’s Akari light sculptures in the exhibition No Ordinary Light: Akari at 75. Advance registration is not required.",
-    "faqs": [
-      {
-        "question": "When is Center of Attention: Akari?",
-        "answer": "Center of Attention: Akari starts Friday, December 4 at 10:30 AM."
-      },
-      {
-        "question": "Where is Center of Attention: Akari?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Center of Attention: Akari?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_75cd525319649429",
-    "slug": "tour-publico-museum-tour-in-spanish",
-    "title": "Tour Público Museum Tour in Spanish",
-    "description": "Tours are conversational and explore select works in the Museum’s collection while introducing the vision of Isamu Noguchi. In keeping with Noguchi’s interest in the visitor’s personal experience of the Museum, groups will be encouraged to share their observations and interpretations throughout the course of the tour.",
-    "startDate": "2026-12-04T17:00:00.000Z",
-    "endDate": "2026-12-04T19:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2025/06/spanish-tour-2025-05-11-40th-Anniversary-Celebration-Photo-Chanel-Matsunami-Govreau-3-1.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1300-tour-publico-museum-tour-in-spanish/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1300-tour-publico-museum-tour-in-spanish/",
-      "retrievedAt": "2026-12-04T18:00:17.765Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Tour Público Museum Tour in Spanish is happening Friday, December 4 at 12:00 PM at The Noguchi Museum in Long Island City, Queens. Tours are conversational and explore select works in the Museum’s collection while introducing the vision of Isamu Noguchi. In keeping with Noguchi’s interest in the visitor’s personal experience of the Museum, groups will be enc",
-    "faqs": [
-      {
-        "question": "When is Tour Público Museum Tour in Spanish?",
-        "answer": "Tour Público Museum Tour in Spanish starts Friday, December 4 at 12:00 PM."
-      },
-      {
-        "question": "Where is Tour Público Museum Tour in Spanish?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Tour Público Museum Tour in Spanish?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_8fdbf5caec824d41",
-    "slug": "gallery-kit-2026-12-04",
-    "title": "Gallery Kit",
-    "description": "Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas. In this session, explore Noguchi’s light sculptures in No Ordinary Light: Akari at 75 and consider how travel inspires you.",
-    "startDate": "2026-12-04T18:30:00.000Z",
-    "endDate": "2026-12-04T20:30:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2025/02/LICLNY25_Noguchi-Museum_Gallery-Kit_20250207_REIZ0023.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1430-gallery-kit/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-04-1430-gallery-kit/",
-      "retrievedAt": "2026-12-04T18:00:16.566Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Gallery Kit is happening Friday, December 4 at 1:30 PM at The Noguchi Museum in Long Island City, Queens. Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas. In this session,",
-    "faqs": [
-      {
-        "question": "When is Gallery Kit?",
-        "answer": "Gallery Kit starts Friday, December 4 at 1:30 PM."
-      },
-      {
-        "question": "Where is Gallery Kit?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Gallery Kit?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
     "id": "qc_1e4ba8dba3251598",
     "slug": "it-s-my-park-at-moore-homestead-playground",
     "title": "It’s My Park at Moore Homestead Playground",
@@ -244,7 +32,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
-      "retrievedAt": "2026-12-04T18:00:03.656Z",
+      "retrievedAt": "2026-12-05T18:01:21.372Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -297,7 +85,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1100-open-studio-shape-to-pattern/",
-      "retrievedAt": "2026-12-04T18:00:16.269Z",
+      "retrievedAt": "2026-12-05T18:01:30.915Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -350,7 +138,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1500-%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%a7%e3%81%ae%e3%83%84%e3%82%a2%e3%83%bc-museum-tour-in-japanese/",
-      "retrievedAt": "2026-12-04T18:00:17.994Z",
+      "retrievedAt": "2026-12-05T18:01:33.092Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -404,7 +192,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-advocacy-community-building-master-composter-course-2/",
-      "retrievedAt": "2026-12-04T18:00:13.399Z",
+      "retrievedAt": "2026-12-05T18:01:27.994Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -426,7 +214,7 @@
   },
   {
     "id": "qc_865487fd70e3c791",
-    "slug": "gallery-kit-2026-12-06",
+    "slug": "gallery-kit",
     "title": "Gallery Kit",
     "description": "Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas. In this session, explore No Ordinary Light: Akari at 75 and create your own drawing inspired by Noguchi’s light sculptures.",
     "startDate": "2026-12-06T15:00:00.000Z",
@@ -457,7 +245,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-06-1100-gallery-kit/",
-      "retrievedAt": "2026-12-04T18:00:18.096Z",
+      "retrievedAt": "2026-12-05T18:01:32.422Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -510,7 +298,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/day-without-art-2026-seeds-in-a-dying-colony/",
-      "retrievedAt": "2026-12-04T18:00:00.816Z",
+      "retrievedAt": "2026-12-05T18:01:19.751Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -564,7 +352,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/printmaking-workshop-a-new-new-yorkers-program-12-06-2026/",
-      "retrievedAt": "2026-12-04T18:00:00.753Z",
+      "retrievedAt": "2026-12-05T18:01:19.782Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -619,7 +407,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/winter-wonder-2026/",
-      "retrievedAt": "2026-12-04T18:00:13.853Z",
+      "retrievedAt": "2026-12-05T18:01:28.213Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -674,7 +462,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-107/",
-      "retrievedAt": "2026-12-04T18:00:13.902Z",
+      "retrievedAt": "2026-12-05T18:01:28.023Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -727,7 +515,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-10-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-04T18:00:18.074Z",
+      "retrievedAt": "2026-12-05T18:01:33.108Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -780,7 +568,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-11-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-04T18:00:18.478Z",
+      "retrievedAt": "2026-12-05T18:01:32.584Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -833,7 +621,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-joseph-austin-playground/",
-      "retrievedAt": "2026-12-04T18:00:07.362Z",
+      "retrievedAt": "2026-12-05T18:01:24.614Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -888,7 +676,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-live-performance/",
-      "retrievedAt": "2026-12-04T18:00:13.754Z",
+      "retrievedAt": "2026-12-05T18:01:28.058Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -941,7 +729,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-12-2026/",
-      "retrievedAt": "2026-12-04T18:00:00.645Z",
+      "retrievedAt": "2026-12-05T18:01:19.705Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -997,7 +785,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/watercolor-workshop-greenhouse-colors-2026/",
-      "retrievedAt": "2026-12-04T18:00:13.779Z",
+      "retrievedAt": "2026-12-05T18:01:28.237Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -1050,7 +838,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-12-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-04T18:00:18.203Z",
+      "retrievedAt": "2026-12-05T18:01:32.279Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -1104,7 +892,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-forest-park-14/",
-      "retrievedAt": "2026-12-04T18:00:07.914Z",
+      "retrievedAt": "2026-12-05T18:01:24.953Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -1157,7 +945,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-13-1030-art-for-families-relationships/",
-      "retrievedAt": "2026-12-04T18:00:18.711Z",
+      "retrievedAt": "2026-12-05T18:01:32.500Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -1210,7 +998,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-grover-cleveland-playground/",
-      "retrievedAt": "2026-12-04T18:00:08.128Z",
+      "retrievedAt": "2026-12-05T18:01:25.660Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -1263,7 +1051,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
-      "retrievedAt": "2026-12-04T18:00:00.367Z",
+      "retrievedAt": "2026-12-05T18:01:19.476Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -1318,7 +1106,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-106/",
-      "retrievedAt": "2026-12-04T18:00:13.683Z",
+      "retrievedAt": "2026-12-05T18:01:28.518Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W51",
@@ -1373,7 +1161,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-105/",
-      "retrievedAt": "2026-12-04T18:00:13.815Z",
+      "retrievedAt": "2026-12-05T18:01:28.109Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1426,7 +1214,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-21-1930-drawing-from-a-distance/",
-      "retrievedAt": "2026-12-04T18:00:18.736Z",
+      "retrievedAt": "2026-12-05T18:01:33.163Z",
       "method": "html"
     },
     "weekKey": "2026-W52",
@@ -1480,7 +1268,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/christmas-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-04T18:00:13.825Z",
+      "retrievedAt": "2026-12-05T18:01:28.412Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1535,7 +1323,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-104/",
-      "retrievedAt": "2026-12-04T18:00:13.983Z",
+      "retrievedAt": "2026-12-05T18:01:28.175Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1589,7 +1377,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/new-years-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-04T18:00:14.006Z",
+      "retrievedAt": "2026-12-05T18:01:28.226Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1644,7 +1432,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-story-of-the-sky-a-family-concert-2/",
-      "retrievedAt": "2026-12-04T18:00:14.022Z",
+      "retrievedAt": "2026-12-05T18:01:28.287Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -1698,7 +1486,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/from-joy-to-justice-celebrating-community-at-january-family-day-legal-aid-society/",
-      "retrievedAt": "2026-12-04T18:00:00.806Z",
+      "retrievedAt": "2026-12-05T18:01:19.789Z",
       "method": "html"
     },
     "weekKey": "2027-W02",
@@ -1752,7 +1540,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-24/",
-      "retrievedAt": "2026-12-04T18:00:13.970Z",
+      "retrievedAt": "2026-12-05T18:01:28.606Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
