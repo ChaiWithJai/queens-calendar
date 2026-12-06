@@ -1,164 +1,5 @@
 [
   {
-    "id": "qc_1e4ba8dba3251598",
-    "slug": "it-s-my-park-at-moore-homestead-playground",
-    "title": "It’s My Park at Moore Homestead Playground",
-    "description": "Volunteer with Rotary Club of New York Queens to beautify Moore Homestead Playground.",
-    "startDate": "2026-12-05T14:00:00.000Z",
-    "endDate": "2026-12-05T15:30:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "community",
-      "arts-culture"
-    ],
-    "tags": [],
-    "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_2-4-1-1-3-1-6-3-5-1-2-2-1-1-3-1-1-1-1-8-1-3-1-1-1-10-1-2-1-1-1-2-1-1-3-1-2-2-6-1-2-1-1-1-1-1.jpg",
-    "price": "0",
-    "registrationUrl": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
-    "venue": {
-      "name": "It’s My Park at Moore Homestead Playground",
-      "address": "Queens, Queens, NY",
-      "neighborhood": "Queens",
-      "latitude": 40.7282,
-      "longitude": -73.7949
-    },
-    "organizer": {
-      "name": "Volunteer",
-      "url": "https://cityparksfoundation.org/"
-    },
-    "source": {
-      "name": "City Parks Foundation",
-      "listingUrl": "https://cityparksfoundation.org/calendar/month/",
-      "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
-      "retrievedAt": "2026-12-05T18:01:21.372Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "It’s My Park at Moore Homestead Playground is happening Saturday, December 5 at 9:00 AM at It’s My Park at Moore Homestead Playground in Queens, Queens. Volunteer with Rotary Club of New York Queens to beautify Moore Homestead Playground.",
-    "faqs": [
-      {
-        "question": "When is It’s My Park at Moore Homestead Playground?",
-        "answer": "It’s My Park at Moore Homestead Playground starts Saturday, December 5 at 9:00 AM."
-      },
-      {
-        "question": "Where is It’s My Park at Moore Homestead Playground?",
-        "answer": "It’s My Park at Moore Homestead Playground, Queens, Queens, NY."
-      },
-      {
-        "question": "How do I register for It’s My Park at Moore Homestead Playground?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Volunteer, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_66f7259ffc4dc0dc",
-    "slug": "open-studio-shape-to-pattern",
-    "title": "Open Studio: Shape to Pattern",
-    "description": "Families with children of all ages are invited to explore the galleries and engage in a related art-making activity in the Education Studio (Level C). Families are encouraged to work together to explore themes connected to the art on view. This month, explore repeating shapes in the Museum galleries and create a geometric pattern of your own design. Free with admission; advance registration is not required.",
-    "startDate": "2026-12-05T15:00:00.000Z",
-    "endDate": "2026-12-05T17:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2025/12/9-2024-04-06-Open-Studio-Photo-Chanel-Matsunami.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1100-open-studio-shape-to-pattern/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1100-open-studio-shape-to-pattern/",
-      "retrievedAt": "2026-12-05T18:01:30.915Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Open Studio: Shape to Pattern is happening Saturday, December 5 at 10:00 AM at The Noguchi Museum in Long Island City, Queens. Families with children of all ages are invited to explore the galleries and engage in a related art-making activity in the Education Studio (Level C). Families are encouraged to work together to explore themes connected to the art on",
-    "faqs": [
-      {
-        "question": "When is Open Studio: Shape to Pattern?",
-        "answer": "Open Studio: Shape to Pattern starts Saturday, December 5 at 10:00 AM."
-      },
-      {
-        "question": "Where is Open Studio: Shape to Pattern?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Open Studio: Shape to Pattern?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_9fca895aae14e890",
-    "slug": "museum-tour-in-japanese",
-    "title": "日本語でのツアー Museum Tour in Japanese",
-    "description": "Tours are conversational and explore select works in the Museum’s collection and exhibitions while introducing the life and vision of Isamu Noguchi. In keeping with Noguchi’s interest in the visitor’s personal experience of the Museum, groups will be encouraged to share their observations and interpretations throughout the course of the tour.",
-    "startDate": "2026-12-05T19:00:00.000Z",
-    "endDate": "2026-12-05T21:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2022/06/Noguchi-Museum-Tours-Public-Programs-4-photo-Katherine-Abbott.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1500-%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%a7%e3%81%ae%e3%83%84%e3%82%a2%e3%83%bc-museum-tour-in-japanese/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-05-1500-%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%a7%e3%81%ae%e3%83%84%e3%82%a2%e3%83%bc-museum-tour-in-japanese/",
-      "retrievedAt": "2026-12-05T18:01:33.092Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "日本語でのツアー Museum Tour in Japanese is happening Saturday, December 5 at 2:00 PM at The Noguchi Museum in Long Island City, Queens. Tours are conversational and explore select works in the Museum’s collection and exhibitions while introducing the life and vision of Isamu Noguchi. In keeping with Noguchi’s interest in the visitor’s personal experience of the Mus",
-    "faqs": [
-      {
-        "question": "When is 日本語でのツアー Museum Tour in Japanese?",
-        "answer": "日本語でのツアー Museum Tour in Japanese starts Saturday, December 5 at 2:00 PM."
-      },
-      {
-        "question": "Where is 日本語でのツアー Museum Tour in Japanese?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for 日本語でのツアー Museum Tour in Japanese?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
     "id": "qc_b66e9fc01d60839a",
     "slug": "compost-advocacy-community-building-master-composter-course",
     "title": "Compost Advocacy & Community-Building (Master Composter Course)",
@@ -192,7 +33,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-advocacy-community-building-master-composter-course-2/",
-      "retrievedAt": "2026-12-05T18:01:27.994Z",
+      "retrievedAt": "2026-12-06T17:54:09.153Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -245,7 +86,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-06-1100-gallery-kit/",
-      "retrievedAt": "2026-12-05T18:01:32.422Z",
+      "retrievedAt": "2026-12-06T17:54:11.521Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -282,7 +123,7 @@
     "tags": [],
     "image": null,
     "price": null,
-    "registrationUrl": "https://queensmuseum.ticketing.veevartapp.com/tickets/view/list/day-without-art-2026-seeds-in-a-dying-colony",
+    "registrationUrl": "https://queensmuseum.org/visit/",
     "venue": {
       "name": "Queens Museum",
       "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
@@ -298,7 +139,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/day-without-art-2026-seeds-in-a-dying-colony/",
-      "retrievedAt": "2026-12-05T18:01:19.751Z",
+      "retrievedAt": "2026-12-06T17:54:00.973Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -352,7 +193,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/printmaking-workshop-a-new-new-yorkers-program-12-06-2026/",
-      "retrievedAt": "2026-12-05T18:01:19.782Z",
+      "retrievedAt": "2026-12-06T17:54:01.009Z",
       "method": "html"
     },
     "weekKey": "2026-W49",
@@ -407,7 +248,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/winter-wonder-2026/",
-      "retrievedAt": "2026-12-05T18:01:28.213Z",
+      "retrievedAt": "2026-12-06T17:54:09.315Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W49",
@@ -462,7 +303,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-107/",
-      "retrievedAt": "2026-12-05T18:01:28.023Z",
+      "retrievedAt": "2026-12-06T17:54:09.286Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -515,7 +356,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-10-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-05T18:01:33.108Z",
+      "retrievedAt": "2026-12-06T17:54:11.750Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -568,7 +409,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-11-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-05T18:01:32.584Z",
+      "retrievedAt": "2026-12-06T17:54:11.592Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -621,7 +462,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-joseph-austin-playground/",
-      "retrievedAt": "2026-12-05T18:01:24.614Z",
+      "retrievedAt": "2026-12-06T17:54:05.999Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -676,7 +517,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-live-performance/",
-      "retrievedAt": "2026-12-05T18:01:28.058Z",
+      "retrievedAt": "2026-12-06T17:54:09.260Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -729,7 +570,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-12-2026/",
-      "retrievedAt": "2026-12-05T18:01:19.705Z",
+      "retrievedAt": "2026-12-06T17:54:00.992Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -785,7 +626,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/watercolor-workshop-greenhouse-colors-2026/",
-      "retrievedAt": "2026-12-05T18:01:28.237Z",
+      "retrievedAt": "2026-12-06T17:54:09.304Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -838,7 +679,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-12-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-05T18:01:32.279Z",
+      "retrievedAt": "2026-12-06T17:54:12.026Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -892,7 +733,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-forest-park-14/",
-      "retrievedAt": "2026-12-05T18:01:24.953Z",
+      "retrievedAt": "2026-12-06T17:54:06.422Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -945,7 +786,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-13-1030-art-for-families-relationships/",
-      "retrievedAt": "2026-12-05T18:01:32.500Z",
+      "retrievedAt": "2026-12-06T17:54:11.848Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -998,7 +839,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-grover-cleveland-playground/",
-      "retrievedAt": "2026-12-05T18:01:25.660Z",
+      "retrievedAt": "2026-12-06T17:54:07.126Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -1051,7 +892,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
-      "retrievedAt": "2026-12-05T18:01:19.476Z",
+      "retrievedAt": "2026-12-06T17:54:00.955Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -1106,7 +947,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-106/",
-      "retrievedAt": "2026-12-05T18:01:28.518Z",
+      "retrievedAt": "2026-12-06T17:54:09.268Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W51",
@@ -1161,7 +1002,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-105/",
-      "retrievedAt": "2026-12-05T18:01:28.109Z",
+      "retrievedAt": "2026-12-06T17:54:09.524Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1214,7 +1055,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-21-1930-drawing-from-a-distance/",
-      "retrievedAt": "2026-12-05T18:01:33.163Z",
+      "retrievedAt": "2026-12-06T17:54:11.935Z",
       "method": "html"
     },
     "weekKey": "2026-W52",
@@ -1268,7 +1109,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/christmas-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-05T18:01:28.412Z",
+      "retrievedAt": "2026-12-06T17:54:09.358Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1323,7 +1164,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-104/",
-      "retrievedAt": "2026-12-05T18:01:28.175Z",
+      "retrievedAt": "2026-12-06T17:54:09.337Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1377,7 +1218,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/new-years-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-05T18:01:28.226Z",
+      "retrievedAt": "2026-12-06T17:54:09.647Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1432,7 +1273,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-story-of-the-sky-a-family-concert-2/",
-      "retrievedAt": "2026-12-05T18:01:28.287Z",
+      "retrievedAt": "2026-12-06T17:54:09.367Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -1486,7 +1327,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/from-joy-to-justice-celebrating-community-at-january-family-day-legal-aid-society/",
-      "retrievedAt": "2026-12-05T18:01:19.789Z",
+      "retrievedAt": "2026-12-06T17:54:00.892Z",
       "method": "html"
     },
     "weekKey": "2027-W02",
@@ -1540,7 +1381,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-24/",
-      "retrievedAt": "2026-12-05T18:01:28.606Z",
+      "retrievedAt": "2026-12-06T17:54:09.383Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
