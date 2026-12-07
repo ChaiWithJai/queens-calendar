@@ -1,329 +1,5 @@
 [
   {
-    "id": "qc_b66e9fc01d60839a",
-    "slug": "compost-advocacy-community-building-master-composter-course",
-    "title": "Compost Advocacy & Community-Building (Master Composter Course)",
-    "description": "Join the QBG compost team for an educational session on Compost Advocacy & Community-Building. This free class counts towards the completion of the Master Composter Course, but anyone is welcome […]",
-    "startDate": "2026-12-06T15:00:00.000Z",
-    "endDate": "2026-12-06T17:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "parks-outdoors",
-      "family",
-      "community"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensbotanical.org/event/compost-advocacy-community-building-master-composter-course-2/",
-    "venue": {
-      "name": "Queens Botanical Garden",
-      "address": "43-50 Main St, Flushing, NY 11355",
-      "neighborhood": "Flushing",
-      "latitude": 40.7516,
-      "longitude": -73.8268
-    },
-    "organizer": {
-      "name": "Queens Botanical Garden",
-      "url": "https://queensbotanical.org/"
-    },
-    "source": {
-      "name": "Queens Botanical Garden",
-      "listingUrl": "https://queensbotanical.org/calendar/",
-      "canonicalUrl": "https://queensbotanical.org/event/compost-advocacy-community-building-master-composter-course-2/",
-      "retrievedAt": "2026-12-06T17:54:09.153Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Compost Advocacy & Community-Building (Master Composter Course) is happening Sunday, December 6 at 10:00 AM at Queens Botanical Garden in Flushing, Queens. Join the QBG compost team for an educational session on Compost Advocacy & Community-Building. This free class counts towards the completion of the Master Composter Course, but anyone is welcome […]",
-    "faqs": [
-      {
-        "question": "When is Compost Advocacy & Community-Building (Master Composter Course)?",
-        "answer": "Compost Advocacy & Community-Building (Master Composter Course) starts Sunday, December 6 at 10:00 AM."
-      },
-      {
-        "question": "Where is Compost Advocacy & Community-Building (Master Composter Course)?",
-        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
-      },
-      {
-        "question": "How do I register for Compost Advocacy & Community-Building (Master Composter Course)?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_865487fd70e3c791",
-    "slug": "gallery-kit",
-    "title": "Gallery Kit",
-    "description": "Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas. In this session, explore No Ordinary Light: Akari at 75 and create your own drawing inspired by Noguchi’s light sculptures.",
-    "startDate": "2026-12-06T15:00:00.000Z",
-    "endDate": "2026-12-06T17:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2025/02/LICLNY25_Noguchi-Museum_Gallery-Kit_20250207_REIZ0023.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-06-1100-gallery-kit/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-06-1100-gallery-kit/",
-      "retrievedAt": "2026-12-06T17:54:11.521Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Gallery Kit is happening Sunday, December 6 at 10:00 AM at The Noguchi Museum in Long Island City, Queens. Visitors are invited to explore Isamu Noguchi’s work and current exhibitions through art-making in the galleries. Each session begins with a motivating question, guiding participants through a creative exploration of materials and ideas. In this session",
-    "faqs": [
-      {
-        "question": "When is Gallery Kit?",
-        "answer": "Gallery Kit starts Sunday, December 6 at 10:00 AM."
-      },
-      {
-        "question": "Where is Gallery Kit?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Gallery Kit?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_88ad7ec23c8e6706",
-    "slug": "day-with-out-art-2026-seeds-in-a-dying-colony",
-    "title": "Day With(out) Art 2026: seeds in a dying colony",
-    "description": "ON A BRIGHT DAY (C’ÉTAIT UN JOUR LUMINEUX) weaves together archival echoes, poetic fragments, and testimonies of Arab queer lives touched by HIV, spanning generations and geographies. Through the voices of the dead and the living, the film transforms silenced histories into a collective act of remembrance and resistance.",
-    "startDate": "2026-12-06T16:30:00.000Z",
-    "endDate": "2026-12-06T21:30:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "community"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensmuseum.org/visit/",
-    "venue": {
-      "name": "Queens Museum",
-      "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
-      "neighborhood": "Flushing Meadows–Corona Park",
-      "latitude": 40.7458,
-      "longitude": -73.8467
-    },
-    "organizer": {
-      "name": "Queens Museum",
-      "url": "https://queensmuseum.org/"
-    },
-    "source": {
-      "name": "Queens Museum",
-      "listingUrl": "https://queensmuseum.org/event/",
-      "canonicalUrl": "https://queensmuseum.org/event/day-without-art-2026-seeds-in-a-dying-colony/",
-      "retrievedAt": "2026-12-06T17:54:00.973Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Day With(out) Art 2026: seeds in a dying colony is happening Sunday, December 6 at 11:30 AM at Queens Museum in Flushing Meadows–Corona Park, Queens. ON A BRIGHT DAY (C’ÉTAIT UN JOUR LUMINEUX) weaves together archival echoes, poetic fragments, and testimonies of Arab queer lives touched by HIV, spanning generations and geographies. Through the voices of the ",
-    "faqs": [
-      {
-        "question": "When is Day With(out) Art 2026: seeds in a dying colony?",
-        "answer": "Day With(out) Art 2026: seeds in a dying colony starts Sunday, December 6 at 11:30 AM."
-      },
-      {
-        "question": "Where is Day With(out) Art 2026: seeds in a dying colony?",
-        "answer": "Queens Museum, New York City Building, Flushing Meadows Corona Park, Queens, NY 11368."
-      },
-      {
-        "question": "How do I register for Day With(out) Art 2026: seeds in a dying colony?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_7b6f55201f45df59",
-    "slug": "printmaking-workshop-a-new-new-yorkers-program",
-    "title": "Printmaking Workshop: A New New Yorkers Program",
-    "description": "This free, adults-only class welcomes anyone interested in exploring the creative possibilities around printmaking techniques. No prior experience is needed; beginners and the simply curious are encouraged to drop in and experiment with a variety of hands‑on techniques.",
-    "startDate": "2026-12-06T19:00:00.000Z",
-    "endDate": "2026-12-06T21:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "community",
-      "technology"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensmuseum.org/visit/",
-    "venue": {
-      "name": "Queens Museum",
-      "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
-      "neighborhood": "Flushing Meadows–Corona Park",
-      "latitude": 40.7458,
-      "longitude": -73.8467
-    },
-    "organizer": {
-      "name": "Queens Museum",
-      "url": "https://queensmuseum.org/"
-    },
-    "source": {
-      "name": "Queens Museum",
-      "listingUrl": "https://queensmuseum.org/event/",
-      "canonicalUrl": "https://queensmuseum.org/event/printmaking-workshop-a-new-new-yorkers-program-12-06-2026/",
-      "retrievedAt": "2026-12-06T17:54:01.009Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Printmaking Workshop: A New New Yorkers Program is happening Sunday, December 6 at 2:00 PM at Queens Museum in Flushing Meadows–Corona Park, Queens. This free, adults-only class welcomes anyone interested in exploring the creative possibilities around printmaking techniques. No prior experience is needed; beginners and the simply curious are encouraged to dr",
-    "faqs": [
-      {
-        "question": "When is Printmaking Workshop: A New New Yorkers Program?",
-        "answer": "Printmaking Workshop: A New New Yorkers Program starts Sunday, December 6 at 2:00 PM."
-      },
-      {
-        "question": "Where is Printmaking Workshop: A New New Yorkers Program?",
-        "answer": "Queens Museum, New York City Building, Flushing Meadows Corona Park, Queens, NY 11368."
-      },
-      {
-        "question": "How do I register for Printmaking Workshop: A New New Yorkers Program?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_d95fbd24d5beac90",
-    "slug": "winter-wonder",
-    "title": "Winter Wonder",
-    "description": "Celebrate the season at Winter Wonder at Queens Botanical Garden with live music, crafts, and festive shopping. Snap photos with Santa and Mrs. Claus, take selfies among the beautiful evergreen displays in the Garden, and enjoy seasonal drinks from the Holiday Bar.",
-    "startDate": "2026-12-06T19:00:00.000Z",
-    "endDate": "2026-12-06T22:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "parks-outdoors",
-      "family",
-      "community",
-      "arts-culture"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensbotanical.org/event/winter-wonder-2026/",
-    "venue": {
-      "name": "Queens Botanical Garden",
-      "address": "43-50 Main St, Flushing, NY 11355",
-      "neighborhood": "Flushing",
-      "latitude": 40.7516,
-      "longitude": -73.8268
-    },
-    "organizer": {
-      "name": "Queens Botanical Garden",
-      "url": "https://queensbotanical.org/"
-    },
-    "source": {
-      "name": "Queens Botanical Garden",
-      "listingUrl": "https://queensbotanical.org/calendar/",
-      "canonicalUrl": "https://queensbotanical.org/event/winter-wonder-2026/",
-      "retrievedAt": "2026-12-06T17:54:09.315Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W49",
-    "answerSummary": "Winter Wonder is happening Sunday, December 6 at 2:00 PM at Queens Botanical Garden in Flushing, Queens. Celebrate the season at Winter Wonder at Queens Botanical Garden with live music, crafts, and festive shopping. Snap photos with Santa and Mrs. Claus, take selfies among the beautiful evergreen displays in the Garden, and enjoy seasonal drinks from the Ho",
-    "faqs": [
-      {
-        "question": "When is Winter Wonder?",
-        "answer": "Winter Wonder starts Sunday, December 6 at 2:00 PM."
-      },
-      {
-        "question": "Where is Winter Wonder?",
-        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
-      },
-      {
-        "question": "How do I register for Winter Wonder?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_96d5eb4f89e206e4",
-    "slug": "compost-build-community-volunteer-days-2026-12-07",
-    "title": "Compost Build Community Volunteer Days",
-    "description": "Join the QBG Compost Staff for our weekly on-site compost build and learn about processing community food scraps into nutrient-rich compost. Register here",
-    "startDate": "2026-12-07T14:30:00.000Z",
-    "endDate": "2026-12-07T17:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "parks-outdoors",
-      "family",
-      "community",
-      "food"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-107/",
-    "venue": {
-      "name": "Queens Botanical Garden",
-      "address": "43-50 Main St, Flushing, NY 11355",
-      "neighborhood": "Flushing",
-      "latitude": 40.7516,
-      "longitude": -73.8268
-    },
-    "organizer": {
-      "name": "Queens Botanical Garden",
-      "url": "https://queensbotanical.org/"
-    },
-    "source": {
-      "name": "Queens Botanical Garden",
-      "listingUrl": "https://queensbotanical.org/calendar/",
-      "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-107/",
-      "retrievedAt": "2026-12-06T17:54:09.286Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Compost Build Community Volunteer Days is happening Monday, December 7 at 9:30 AM at Queens Botanical Garden in Flushing, Queens. Join the QBG Compost Staff for our weekly on-site compost build and learn about processing community food scraps into nutrient-rich compost. Register here",
-    "faqs": [
-      {
-        "question": "When is Compost Build Community Volunteer Days?",
-        "answer": "Compost Build Community Volunteer Days starts Monday, December 7 at 9:30 AM."
-      },
-      {
-        "question": "Where is Compost Build Community Volunteer Days?",
-        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
-      },
-      {
-        "question": "How do I register for Compost Build Community Volunteer Days?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
-      }
-    ]
-  },
-  {
     "id": "qc_801b7a0bcc88ab3a",
     "slug": "artists-at-noguchi-martha-graham-dance-company-2026-12-10",
     "title": "Artists at Noguchi: Martha Graham Dance Company",
@@ -356,7 +32,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-10-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-06T17:54:11.750Z",
+      "retrievedAt": "2026-12-07T22:54:12.457Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -409,7 +85,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-11-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-06T17:54:11.592Z",
+      "retrievedAt": "2026-12-07T22:54:12.587Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -462,7 +138,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-joseph-austin-playground/",
-      "retrievedAt": "2026-12-06T17:54:05.999Z",
+      "retrievedAt": "2026-12-07T22:54:06.082Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -517,7 +193,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-live-performance/",
-      "retrievedAt": "2026-12-06T17:54:09.260Z",
+      "retrievedAt": "2026-12-07T22:54:10.449Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -570,7 +246,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-12-2026/",
-      "retrievedAt": "2026-12-06T17:54:00.992Z",
+      "retrievedAt": "2026-12-07T22:54:01.003Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -626,7 +302,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/watercolor-workshop-greenhouse-colors-2026/",
-      "retrievedAt": "2026-12-06T17:54:09.304Z",
+      "retrievedAt": "2026-12-07T22:54:10.500Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -679,7 +355,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-12-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-06T17:54:12.026Z",
+      "retrievedAt": "2026-12-07T22:54:12.976Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -733,7 +409,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-forest-park-14/",
-      "retrievedAt": "2026-12-06T17:54:06.422Z",
+      "retrievedAt": "2026-12-07T22:54:05.205Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -786,7 +462,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-13-1030-art-for-families-relationships/",
-      "retrievedAt": "2026-12-06T17:54:11.848Z",
+      "retrievedAt": "2026-12-07T22:54:12.956Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -839,7 +515,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-grover-cleveland-playground/",
-      "retrievedAt": "2026-12-06T17:54:07.126Z",
+      "retrievedAt": "2026-12-07T22:54:06.461Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -892,7 +568,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
-      "retrievedAt": "2026-12-06T17:54:00.955Z",
+      "retrievedAt": "2026-12-07T22:54:00.775Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -947,7 +623,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-106/",
-      "retrievedAt": "2026-12-06T17:54:09.268Z",
+      "retrievedAt": "2026-12-07T22:54:10.556Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W51",
@@ -1002,7 +678,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-105/",
-      "retrievedAt": "2026-12-06T17:54:09.524Z",
+      "retrievedAt": "2026-12-07T22:54:10.697Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1055,7 +731,7 @@
       "name": "The Noguchi Museum",
       "listingUrl": "https://www.noguchi.org/museum/calendar/",
       "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-21-1930-drawing-from-a-distance/",
-      "retrievedAt": "2026-12-06T17:54:11.935Z",
+      "retrievedAt": "2026-12-07T22:54:12.986Z",
       "method": "html"
     },
     "weekKey": "2026-W52",
@@ -1109,7 +785,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/christmas-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-06T17:54:09.358Z",
+      "retrievedAt": "2026-12-07T22:54:10.674Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -1164,7 +840,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-104/",
-      "retrievedAt": "2026-12-06T17:54:09.337Z",
+      "retrievedAt": "2026-12-07T22:54:10.652Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1218,7 +894,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/new-years-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-06T17:54:09.647Z",
+      "retrievedAt": "2026-12-07T22:54:10.596Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1273,7 +949,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-story-of-the-sky-a-family-concert-2/",
-      "retrievedAt": "2026-12-06T17:54:09.367Z",
+      "retrievedAt": "2026-12-07T22:54:10.619Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -1327,7 +1003,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/from-joy-to-justice-celebrating-community-at-january-family-day-legal-aid-society/",
-      "retrievedAt": "2026-12-06T17:54:00.892Z",
+      "retrievedAt": "2026-12-07T22:54:01.082Z",
       "method": "html"
     },
     "weekKey": "2027-W02",
@@ -1381,7 +1057,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-24/",
-      "retrievedAt": "2026-12-06T17:54:09.383Z",
+      "retrievedAt": "2026-12-07T22:54:10.705Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -1397,6 +1073,117 @@
       },
       {
         "question": "How do I register for Compost Beautification Community Volunteer Days?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_5522aeed444091d5",
+    "slug": "martin-luther-king-jr-day-garden-is-open",
+    "title": "Martin Luther King Jr. Day – Garden is OPEN",
+    "description": "Queens Botanical Garden is OPEN on Martin Luther King Jr. Day",
+    "startDate": "2027-01-18T05:00:00.000Z",
+    "endDate": "2027-01-19T04:59:59.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "parks-outdoors",
+      "family",
+      "community",
+      "arts-culture"
+    ],
+    "tags": [],
+    "image": null,
+    "price": null,
+    "registrationUrl": "https://queensbotanical.org/event/martin-luther-king-jr-day-garden-is-open-3-4/",
+    "venue": {
+      "name": "Queens Botanical Garden",
+      "address": "43-50 Main St, Flushing, NY 11355",
+      "neighborhood": "Flushing",
+      "latitude": 40.7516,
+      "longitude": -73.8268
+    },
+    "organizer": {
+      "name": "Queens Botanical Garden",
+      "url": "http://www.staging12.queensbotanical.org"
+    },
+    "source": {
+      "name": "Queens Botanical Garden",
+      "listingUrl": "https://queensbotanical.org/calendar/",
+      "canonicalUrl": "https://queensbotanical.org/event/martin-luther-king-jr-day-garden-is-open-3-4/",
+      "retrievedAt": "2026-12-07T22:54:10.724Z",
+      "method": "json-ld"
+    },
+    "weekKey": "2027-W03",
+    "answerSummary": "Martin Luther King Jr. Day – Garden is OPEN is happening Monday, January 18 at 12:00 AM at Queens Botanical Garden in Flushing, Queens. Queens Botanical Garden is OPEN on Martin Luther King Jr. Day",
+    "faqs": [
+      {
+        "question": "When is Martin Luther King Jr. Day – Garden is OPEN?",
+        "answer": "Martin Luther King Jr. Day – Garden is OPEN starts Monday, January 18 at 12:00 AM."
+      },
+      {
+        "question": "Where is Martin Luther King Jr. Day – Garden is OPEN?",
+        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
+      },
+      {
+        "question": "How do I register for Martin Luther King Jr. Day – Garden is OPEN?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_ac1cc4e589f79d70",
+    "slug": "farm-cooking-workshop-preserving-elderberries",
+    "title": "Farm Cooking Workshop: Preserving Elderberries",
+    "description": "Join us in making elderberry syrup using QBG Farm elderberries, QBG honey, and other QBG-grown herbs! Learn about the beneficial and medicinal uses of elderberries as well, as other medicinal products we grow at the QBG Farm. All participants will take home some freshly made elderberry syrup.",
+    "startDate": "2027-01-24T14:30:00.000Z",
+    "endDate": "2027-01-24T17:00:00.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "parks-outdoors",
+      "family",
+      "community",
+      "arts-culture",
+      "food"
+    ],
+    "tags": [],
+    "image": null,
+    "price": null,
+    "registrationUrl": "https://queensbotanical.org/event/farm-cooking-workshop-preserving-elderberries-2/",
+    "venue": {
+      "name": "Queens Botanical Garden",
+      "address": "43-50 Main St, Flushing, NY 11355",
+      "neighborhood": "Flushing",
+      "latitude": 40.7516,
+      "longitude": -73.8268
+    },
+    "organizer": {
+      "name": "Queens Botanical Garden",
+      "url": "https://queensbotanical.org/"
+    },
+    "source": {
+      "name": "Queens Botanical Garden",
+      "listingUrl": "https://queensbotanical.org/calendar/",
+      "canonicalUrl": "https://queensbotanical.org/event/farm-cooking-workshop-preserving-elderberries-2/",
+      "retrievedAt": "2026-12-07T22:54:10.744Z",
+      "method": "json-ld"
+    },
+    "weekKey": "2027-W03",
+    "answerSummary": "Farm Cooking Workshop: Preserving Elderberries is happening Sunday, January 24 at 9:30 AM at Queens Botanical Garden in Flushing, Queens. Join us in making elderberry syrup using QBG Farm elderberries, QBG honey, and other QBG-grown herbs! Learn about the beneficial and medicinal uses of elderberries as well, as other medicinal products we grow at the QBG Fa",
+    "faqs": [
+      {
+        "question": "When is Farm Cooking Workshop: Preserving Elderberries?",
+        "answer": "Farm Cooking Workshop: Preserving Elderberries starts Sunday, January 24 at 9:30 AM."
+      },
+      {
+        "question": "Where is Farm Cooking Workshop: Preserving Elderberries?",
+        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
+      },
+      {
+        "question": "How do I register for Farm Cooking Workshop: Preserving Elderberries?",
         "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
       }
     ]
