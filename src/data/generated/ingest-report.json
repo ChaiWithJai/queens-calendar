@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:54:17.967Z",
+  "generatedAt": "2026-12-08T21:23:26.981Z",
   "catalogStatus": "fresh",
   "sources": [
     {
@@ -17,15 +17,15 @@
           ]
         },
         {
-          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-15-2026/",
-          "reasons": [
-            "outside rolling publication window (2026-11-15T15:30:00.000Z)"
-          ]
-        },
-        {
           "link": "https://queensmuseum.org/event/world-aids-day-intervention-interpretation-station-2026/",
           "reasons": [
             "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-15-2026/",
+          "reasons": [
+            "outside rolling publication window (2026-11-15T15:30:00.000Z)"
           ]
         },
         {
@@ -35,25 +35,25 @@
           ]
         },
         {
-          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-14-2026/",
+          "link": "https://queensmuseum.org/event/printmaking-workshop-a-new-new-yorkers-program-12-06-2026/",
           "reasons": [
-            "outside rolling publication window (2026-11-14T15:30:00.000Z)"
+            "outside rolling publication window (2026-12-06T19:00:00.000Z)"
           ]
         }
       ],
       "errors": [],
-      "durationMs": 1123
+      "durationMs": 1344
     },
     {
       "id": "city-parks-foundation",
       "name": "City Parks Foundation",
       "status": "ok",
-      "discovered": 26,
+      "discovered": 25,
       "accepted": 3,
-      "rejected": 23,
+      "rejected": 22,
       "rejections": [
         {
-          "link": "https://cityparksfoundation.org/events/funk-flex-birthday-rb-picnic/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-ewen-park-31/",
           "reasons": [
             "could not extract title/date from page"
           ]
@@ -65,26 +65,26 @@
           ]
         },
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
-          "reasons": [
-            "outside rolling publication window (2026-12-05T14:00:00.000Z)"
-          ]
-        },
-        {
           "link": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-39/",
           "reasons": [
             "could not extract title/date from page"
           ]
         },
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-franz-sigel-park-11/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-wolfes-pond-park-15/",
+          "reasons": [
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-seth-low-playground-bealin-square-49/",
           "reasons": [
             "could not extract title/date from page"
           ]
         }
       ],
       "errors": [],
-      "durationMs": 7654
+      "durationMs": 7571
     },
     {
       "id": "museum-moving-image",
@@ -97,7 +97,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "durationMs": 97
+      "durationMs": 95
     },
     {
       "id": "queens-public-library",
@@ -110,7 +110,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 313
+      "durationMs": 250
     },
     {
       "id": "flushing-town-hall",
@@ -123,7 +123,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 403
+      "durationMs": 542
     },
     {
       "id": "queens-botanical-garden",
@@ -134,7 +134,7 @@
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 861
+      "durationMs": 1502
     },
     {
       "id": "noguchi-museum",
@@ -145,7 +145,7 @@
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 2228
+      "durationMs": 2386
     },
     {
       "id": "socrates-sculpture-park",
@@ -158,7 +158,7 @@
       "errors": [
         "HTTP 404"
       ],
-      "durationMs": 497
+      "durationMs": 512
     },
     {
       "id": "queens-theatre",
@@ -171,13 +171,13 @@
       "errors": [
         "fetch failed"
       ],
-      "durationMs": 4479
+      "durationMs": 4627
     }
   ],
   "totals": {
-    "discovered": 63,
+    "discovered": 62,
     "accepted": 23,
     "published": 22,
-    "rejected": 40
+    "rejected": 39
   }
 }
