@@ -1,111 +1,5 @@
 [
   {
-    "id": "qc_801b7a0bcc88ab3a",
-    "slug": "artists-at-noguchi-martha-graham-dance-company-2026-12-10",
-    "title": "Artists at Noguchi: Martha Graham Dance Company",
-    "description": "Drawing from movement phrases from Martha Graham’s choreography in their embodied memory, the four dancers will respond to the form and light of Akari. Honoring the profound extended collaboration between Graham and Noguchi, the performances will animate Noguchi’s belief that Akari “comes to life in how it is shown, in how it is in relation to people’s lives and in relation to the environment in which it is placed.”",
-    "startDate": "2026-12-10T22:00:00.000Z",
-    "endDate": "2026-12-11T00:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2026/11/Xin-Ying-Errand-into-the-Maze-photo-Hibbard-Nash.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-10-1800-artists-at-noguchi-martha-graham-dance-company/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-10-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-10T00:07:17.519Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Artists at Noguchi: Martha Graham Dance Company is happening Thursday, December 10 at 5:00 PM at The Noguchi Museum in Long Island City, Queens. Drawing from movement phrases from Martha Graham’s choreography in their embodied memory, the four dancers will respond to the form and light of Akari. Honoring the profound extended collaboration between Graham and",
-    "faqs": [
-      {
-        "question": "When is Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "Artists at Noguchi: Martha Graham Dance Company starts Thursday, December 10 at 5:00 PM."
-      },
-      {
-        "question": "Where is Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_2d4b1f14e519e37f",
-    "slug": "artists-at-noguchi-martha-graham-dance-company-2026-12-11",
-    "title": "Artists at Noguchi: Martha Graham Dance Company",
-    "description": "Drawing from movement phrases from Martha Graham’s choreography in their embodied memory, the four dancers will respond to the form and light of Akari. Honoring the profound extended collaboration between Graham and Noguchi, the performances will animate Noguchi’s belief that Akari “comes to life in how it is shown, in how it is in relation to people’s lives and in relation to the environment in which it is placed.”",
-    "startDate": "2026-12-11T22:00:00.000Z",
-    "endDate": "2026-12-12T00:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2026/11/Xin-Ying-Errand-into-the-Maze-photo-Hibbard-Nash.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-11-1800-artists-at-noguchi-martha-graham-dance-company/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-11-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-10T00:07:17.902Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Artists at Noguchi: Martha Graham Dance Company is happening Friday, December 11 at 5:00 PM at The Noguchi Museum in Long Island City, Queens. Drawing from movement phrases from Martha Graham’s choreography in their embodied memory, the four dancers will respond to the form and light of Akari. Honoring the profound extended collaboration between Graham and N",
-    "faqs": [
-      {
-        "question": "When is Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "Artists at Noguchi: Martha Graham Dance Company starts Friday, December 11 at 5:00 PM."
-      },
-      {
-        "question": "Where is Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
-      }
-    ]
-  },
-  {
     "id": "qc_c559e7ee2b93ecce",
     "slug": "it-s-my-park-at-joseph-austin-playground",
     "title": "It’s My Park at Joseph Austin Playground",
@@ -138,7 +32,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-joseph-austin-playground/",
-      "retrievedAt": "2026-12-10T00:07:08.764Z",
+      "retrievedAt": "2026-12-11T02:38:50.074Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -193,7 +87,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-live-performance/",
-      "retrievedAt": "2026-12-10T00:07:15.501Z",
+      "retrievedAt": "2026-12-11T02:38:56.542Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -246,7 +140,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-12-2026/",
-      "retrievedAt": "2026-12-10T00:07:04.735Z",
+      "retrievedAt": "2026-12-11T02:38:44.477Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -302,7 +196,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/watercolor-workshop-greenhouse-colors-2026/",
-      "retrievedAt": "2026-12-10T00:07:15.520Z",
+      "retrievedAt": "2026-12-11T02:38:56.904Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -319,59 +213,6 @@
       {
         "question": "How do I register for Watercolor Workshop: Greenhouse Colors?",
         "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_065ee226d47e3d98",
-    "slug": "artists-at-noguchi-martha-graham-dance-company-2026-12-12",
-    "title": "Artists at Noguchi: Martha Graham Dance Company",
-    "description": "Drawing from movement phrases from Martha Graham’s choreography in their embodied memory, the four dancers will respond to the form and light of Akari. Honoring the profound extended collaboration between Graham and Noguchi, the performances will animate Noguchi’s belief that Akari “comes to life in how it is shown, in how it is in relation to people’s lives and in relation to the environment in which it is placed.”",
-    "startDate": "2026-12-12T22:00:00.000Z",
-    "endDate": "2026-12-13T00:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2026/11/Xin-Ying-Errand-into-the-Maze-photo-Hibbard-Nash.jpg",
-    "price": null,
-    "registrationUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-12-1800-artists-at-noguchi-martha-graham-dance-company/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-12-1800-artists-at-noguchi-martha-graham-dance-company/",
-      "retrievedAt": "2026-12-10T00:07:17.801Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Artists at Noguchi: Martha Graham Dance Company is happening Saturday, December 12 at 5:00 PM at The Noguchi Museum in Long Island City, Queens. Drawing from movement phrases from Martha Graham’s choreography in their embodied memory, the four dancers will respond to the form and light of Akari. Honoring the profound extended collaboration between Graham and",
-    "faqs": [
-      {
-        "question": "When is Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "Artists at Noguchi: Martha Graham Dance Company starts Saturday, December 12 at 5:00 PM."
-      },
-      {
-        "question": "Where is Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Artists at Noguchi: Martha Graham Dance Company?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
       }
     ]
   },
@@ -409,7 +250,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-forest-park-14/",
-      "retrievedAt": "2026-12-10T00:07:09.916Z",
+      "retrievedAt": "2026-12-11T02:38:50.155Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -426,59 +267,6 @@
       {
         "question": "How do I register for It’s My Park at Forest Park?",
         "answer": "Use the organizer's registration link. Queens Calendar links directly to Volunteer, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_1a7022a40306d8e6",
-    "slug": "art-for-families",
-    "title": "Art for Families",
-    "description": "Space is limited and advance registration is required. The program registration includes Museum admission. Family programs are free for members at the Family level and above, SNAP benefits recipients with EBT card or WIC card, and members of Cool Culture.",
-    "startDate": "2026-12-13T14:30:00.000Z",
-    "endDate": "2026-12-13T16:30:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2025/10/Art-for-Families-Wufoo-1.png",
-    "price": null,
-    "registrationUrl": "https://noguchieducation.wufoo.com/forms/x33up3l11g9l1r/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-13-1030-art-for-families-relationships/",
-      "retrievedAt": "2026-12-10T00:07:18.018Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Art for Families is happening Sunday, December 13 at 9:30 AM at The Noguchi Museum in Long Island City, Queens. Space is limited and advance registration is required. The program registration includes Museum admission. Family programs are free for members at the Family level and above, SNAP benefits recipients with EBT card or WIC card, and members of Cool C",
-    "faqs": [
-      {
-        "question": "When is Art for Families?",
-        "answer": "Art for Families starts Sunday, December 13 at 9:30 AM."
-      },
-      {
-        "question": "Where is Art for Families?",
-        "answer": "The Noguchi Museum, 9-01 33rd Rd, Long Island City, NY 11106."
-      },
-      {
-        "question": "How do I register for Art for Families?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
       }
     ]
   },
@@ -515,7 +303,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-grover-cleveland-playground/",
-      "retrievedAt": "2026-12-10T00:07:09.950Z",
+      "retrievedAt": "2026-12-11T02:38:50.278Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W50",
@@ -532,6 +320,59 @@
       {
         "question": "How do I register for It’s My Park at Grover Cleveland Playground?",
         "answer": "Use the organizer's registration link. Queens Calendar links directly to Volunteer, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_74db39cbd096bb83",
+    "slug": "extended-hours-parents-night-out",
+    "title": "Extended Hours: Parents’ Night Out",
+    "description": "Museum Hours: 11:00 am – 7:00 pm. Please note that the last entry to the galleries is at 6:45 pm.",
+    "startDate": "2026-12-13T16:00:00.000Z",
+    "endDate": "2026-12-14T00:00:00.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "arts-culture",
+      "community"
+    ],
+    "tags": [],
+    "image": null,
+    "price": null,
+    "registrationUrl": "https://queensmuseum.org/visit/",
+    "venue": {
+      "name": "Queens Museum",
+      "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
+      "neighborhood": "Flushing Meadows–Corona Park",
+      "latitude": 40.7458,
+      "longitude": -73.8467
+    },
+    "organizer": {
+      "name": "Queens Museum",
+      "url": "https://queensmuseum.org/"
+    },
+    "source": {
+      "name": "Queens Museum",
+      "listingUrl": "https://queensmuseum.org/event/",
+      "canonicalUrl": "https://queensmuseum.org/event/extended-hours-parents-night-out-dec-2026/",
+      "retrievedAt": "2026-12-11T02:38:44.233Z",
+      "method": "html"
+    },
+    "weekKey": "2026-W50",
+    "answerSummary": "Extended Hours: Parents’ Night Out is happening Sunday, December 13 at 11:00 AM at Queens Museum in Flushing Meadows–Corona Park, Queens. Museum Hours: 11:00 am – 7:00 pm. Please note that the last entry to the galleries is at 6:45 pm.",
+    "faqs": [
+      {
+        "question": "When is Extended Hours: Parents’ Night Out?",
+        "answer": "Extended Hours: Parents’ Night Out starts Sunday, December 13 at 11:00 AM."
+      },
+      {
+        "question": "Where is Extended Hours: Parents’ Night Out?",
+        "answer": "Queens Museum, New York City Building, Flushing Meadows Corona Park, Queens, NY 11368."
+      },
+      {
+        "question": "How do I register for Extended Hours: Parents’ Night Out?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Museum, the event source."
       }
     ]
   },
@@ -568,7 +409,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
-      "retrievedAt": "2026-12-10T00:07:04.804Z",
+      "retrievedAt": "2026-12-11T02:38:44.465Z",
       "method": "html"
     },
     "weekKey": "2026-W50",
@@ -623,7 +464,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-106/",
-      "retrievedAt": "2026-12-10T00:07:15.675Z",
+      "retrievedAt": "2026-12-11T02:38:59.130Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W51",
@@ -678,7 +519,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-105/",
-      "retrievedAt": "2026-12-10T00:07:16.153Z",
+      "retrievedAt": "2026-12-11T02:39:00.583Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -695,59 +536,6 @@
       {
         "question": "How do I register for Compost Build Community Volunteer Days?",
         "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_531c62832ac39f30",
-    "slug": "drawing-from-a-distance",
-    "title": "Drawing from a Distance",
-    "description": "Registrants will be sent a link to participate through Zoom and should prepare to bring their own drawing tools and paper to the virtual session. Please email education@noguchi.org with questions about accessibility needs such as closed captioning, or high-resolution artwork images in advance of the program.",
-    "startDate": "2026-12-21T23:30:00.000Z",
-    "endDate": "2026-12-22T01:30:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "online",
-    "categories": [
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://www.noguchi.org/wp-content/uploads/2024/12/drawing-from-a-distance-sketch-by-luned-palmer-scaled.jpg",
-    "price": null,
-    "registrationUrl": "https://noguchieducation.wufoo.com/forms/drawing-from-a-distance-p6eix921vky19y/",
-    "venue": {
-      "name": "The Noguchi Museum",
-      "address": "9-01 33rd Rd, Long Island City, NY 11106",
-      "neighborhood": "Long Island City",
-      "latitude": 40.7668,
-      "longitude": -73.9381
-    },
-    "organizer": {
-      "name": "The Noguchi Museum",
-      "url": "https://www.noguchi.org/"
-    },
-    "source": {
-      "name": "The Noguchi Museum",
-      "listingUrl": "https://www.noguchi.org/museum/calendar/",
-      "canonicalUrl": "https://www.noguchi.org/museum/calendar/event/2026-12-21-1930-drawing-from-a-distance/",
-      "retrievedAt": "2026-12-10T00:07:18.129Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W52",
-    "answerSummary": "Drawing from a Distance is happening Monday, December 21 at 6:30 PM online. Registrants will be sent a link to participate through Zoom and should prepare to bring their own drawing tools and paper to the virtual session. Please email education@noguchi.org with questions about accessibility needs such as closed captioning, or high-resolution artwork images i",
-    "faqs": [
-      {
-        "question": "When is Drawing from a Distance?",
-        "answer": "Drawing from a Distance starts Monday, December 21 at 6:30 PM."
-      },
-      {
-        "question": "Where is Drawing from a Distance?",
-        "answer": "This event is online."
-      },
-      {
-        "question": "How do I register for Drawing from a Distance?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to The Noguchi Museum, the event source."
       }
     ]
   },
@@ -785,7 +573,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/christmas-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-10T00:07:15.550Z",
+      "retrievedAt": "2026-12-11T02:39:01.378Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -838,7 +626,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-brookville-park-7/",
-      "retrievedAt": "2026-12-10T00:07:12.516Z",
+      "retrievedAt": "2026-12-11T02:38:53.339Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -893,7 +681,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-104/",
-      "retrievedAt": "2026-12-10T00:07:15.540Z",
+      "retrievedAt": "2026-12-11T02:38:57.001Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -947,7 +735,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/new-years-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-10T00:07:15.569Z",
+      "retrievedAt": "2026-12-11T02:38:56.746Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -1002,7 +790,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-story-of-the-sky-a-family-concert-2/",
-      "retrievedAt": "2026-12-10T00:07:15.592Z",
+      "retrievedAt": "2026-12-11T02:38:56.935Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -1056,7 +844,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/from-joy-to-justice-celebrating-community-at-january-family-day-legal-aid-society/",
-      "retrievedAt": "2026-12-10T00:07:04.875Z",
+      "retrievedAt": "2026-12-11T02:38:44.498Z",
       "method": "html"
     },
     "weekKey": "2027-W02",
@@ -1110,7 +898,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-24/",
-      "retrievedAt": "2026-12-10T00:07:15.604Z",
+      "retrievedAt": "2026-12-11T02:38:57.086Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -1165,7 +953,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/martin-luther-king-jr-day-garden-is-open-3-4/",
-      "retrievedAt": "2026-12-10T00:07:15.618Z",
+      "retrievedAt": "2026-12-11T02:38:57.128Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W03",
@@ -1221,7 +1009,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/farm-cooking-workshop-preserving-elderberries-2/",
-      "retrievedAt": "2026-12-10T00:07:15.636Z",
+      "retrievedAt": "2026-12-11T02:38:57.198Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W03",
