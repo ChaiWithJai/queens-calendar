@@ -1,335 +1,11 @@
 [
   {
-    "id": "qc_c559e7ee2b93ecce",
-    "slug": "it-s-my-park-at-joseph-austin-playground",
-    "title": "It’s My Park at Joseph Austin Playground",
-    "description": "volunteer with Friends of Joseph Austin Playground to steward at Joseph Austin Playground.",
-    "startDate": "2026-12-12T14:00:00.000Z",
-    "endDate": "2026-12-12T16:30:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "community",
-      "arts-culture"
-    ],
-    "tags": [],
-    "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_1-2-1-1-2-2-2-1-1-3-4-3-2-3-5-1-1-3-2-1-1-1-16-2-3-1-2-1-10-1-3-1-2-1-2-1-4-1-1-6-2-5-3-1-1-1-4-1-3.jpg",
-    "price": "0",
-    "registrationUrl": "https://cityparksfoundation.org/events/its-my-park-at-joseph-austin-playground/",
-    "venue": {
-      "name": "It’s My Park at Joseph Austin Playground",
-      "address": "Queens, Queens, NY",
-      "neighborhood": "Queens",
-      "latitude": 40.7282,
-      "longitude": -73.7949
-    },
-    "organizer": {
-      "name": "Volunteer",
-      "url": "https://cityparksfoundation.org/"
-    },
-    "source": {
-      "name": "City Parks Foundation",
-      "listingUrl": "https://cityparksfoundation.org/calendar/month/",
-      "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-joseph-austin-playground/",
-      "retrievedAt": "2026-12-11T02:38:50.074Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "It’s My Park at Joseph Austin Playground is happening Saturday, December 12 at 9:00 AM at It’s My Park at Joseph Austin Playground in Queens, Queens. volunteer with Friends of Joseph Austin Playground to steward at Joseph Austin Playground.",
-    "faqs": [
-      {
-        "question": "When is It’s My Park at Joseph Austin Playground?",
-        "answer": "It’s My Park at Joseph Austin Playground starts Saturday, December 12 at 9:00 AM."
-      },
-      {
-        "question": "Where is It’s My Park at Joseph Austin Playground?",
-        "answer": "It’s My Park at Joseph Austin Playground, Queens, Queens, NY."
-      },
-      {
-        "question": "How do I register for It’s My Park at Joseph Austin Playground?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Volunteer, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_195f723f2c74c529",
-    "slug": "morley-story-of-the-sky-a-family-concert-2026-12-12",
-    "title": "Morley: Story of the Sky – A Family Concert",
-    "description": "Join celebrated singer and recording artist Morley for a joyful, interactive family concert featuring songs from her debut children’s and family album, Story Of The Sky, co-produced with Grammy Award-winning […]",
-    "startDate": "2026-12-12T16:00:00.000Z",
-    "endDate": "2026-12-12T17:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "parks-outdoors",
-      "family",
-      "community",
-      "arts-culture"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensbotanical.org/event/morley-live-performance/",
-    "venue": {
-      "name": "Queens Botanical Garden",
-      "address": "43-50 Main St, Flushing, NY 11355",
-      "neighborhood": "Flushing",
-      "latitude": 40.7516,
-      "longitude": -73.8268
-    },
-    "organizer": {
-      "name": "Queens Botanical Garden",
-      "url": "https://queensbotanical.org/"
-    },
-    "source": {
-      "name": "Queens Botanical Garden",
-      "listingUrl": "https://queensbotanical.org/calendar/",
-      "canonicalUrl": "https://queensbotanical.org/event/morley-live-performance/",
-      "retrievedAt": "2026-12-11T02:38:56.542Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Morley: Story of the Sky – A Family Concert is happening Saturday, December 12 at 11:00 AM at Queens Botanical Garden in Flushing, Queens. Join celebrated singer and recording artist Morley for a joyful, interactive family concert featuring songs from her debut children’s and family album, Story Of The Sky, co-produced with Grammy Award-winning […]",
-    "faqs": [
-      {
-        "question": "When is Morley: Story of the Sky – A Family Concert?",
-        "answer": "Morley: Story of the Sky – A Family Concert starts Saturday, December 12 at 11:00 AM."
-      },
-      {
-        "question": "Where is Morley: Story of the Sky – A Family Concert?",
-        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
-      },
-      {
-        "question": "How do I register for Morley: Story of the Sky – A Family Concert?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_37a3c2eae405ba2d",
-    "slug": "artaccess-open-studios-estudio-abierto-2026-12-12",
-    "title": "ArtAccess: Open Studios / Estudio Abierto",
-    "description": "Los programas brindan oportunidades para que niñas, niños,adolescentes y adultos con discapacidades interactúen con sus compañeros y amplíen sus intereses a través de actividades de creación artística mientras exploran las exhibiciones. Habra un tema nuevo y actividades diferentes cada mes.",
-    "startDate": "2026-12-12T16:30:00.000Z",
-    "endDate": "2026-12-12T21:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "community"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensmuseum.ticketing.veevartapp.com/tickets/view/list/december-art-access-open-studios",
-    "venue": {
-      "name": "Queens Museum",
-      "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
-      "neighborhood": "Flushing Meadows–Corona Park",
-      "latitude": 40.7458,
-      "longitude": -73.8467
-    },
-    "organizer": {
-      "name": "Queens Museum",
-      "url": "https://queensmuseum.org/"
-    },
-    "source": {
-      "name": "Queens Museum",
-      "listingUrl": "https://queensmuseum.org/event/",
-      "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-12-2026/",
-      "retrievedAt": "2026-12-11T02:38:44.477Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "ArtAccess: Open Studios / Estudio Abierto is happening Saturday, December 12 at 11:30 AM at Queens Museum in Flushing Meadows–Corona Park, Queens. Los programas brindan oportunidades para que niñas, niños,adolescentes y adultos con discapacidades interactúen con sus compañeros y amplíen sus intereses a través de actividades de creación artística mientras exp",
-    "faqs": [
-      {
-        "question": "When is ArtAccess: Open Studios / Estudio Abierto?",
-        "answer": "ArtAccess: Open Studios / Estudio Abierto starts Saturday, December 12 at 11:30 AM."
-      },
-      {
-        "question": "Where is ArtAccess: Open Studios / Estudio Abierto?",
-        "answer": "Queens Museum, New York City Building, Flushing Meadows Corona Park, Queens, NY 11368."
-      },
-      {
-        "question": "How do I register for ArtAccess: Open Studios / Estudio Abierto?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_f314ce1848de2c93",
-    "slug": "watercolor-workshop-greenhouse-colors",
-    "title": "Watercolor Workshop: Greenhouse Colors",
-    "description": "Learn the basic techniques of painting with watercolors with artist Chemin Hsiao. This class will feature an exclusive peek inside QBG's Greenhouse.",
-    "startDate": "2026-12-12T18:00:00.000Z",
-    "endDate": "2026-12-12T20:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "parks-outdoors",
-      "family",
-      "community",
-      "arts-culture",
-      "technology"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensbotanical.org/event/watercolor-workshop-greenhouse-colors-2026/",
-    "venue": {
-      "name": "Queens Botanical Garden",
-      "address": "43-50 Main St, Flushing, NY 11355",
-      "neighborhood": "Flushing",
-      "latitude": 40.7516,
-      "longitude": -73.8268
-    },
-    "organizer": {
-      "name": "Queens Botanical Garden",
-      "url": "https://queensbotanical.org/"
-    },
-    "source": {
-      "name": "Queens Botanical Garden",
-      "listingUrl": "https://queensbotanical.org/calendar/",
-      "canonicalUrl": "https://queensbotanical.org/event/watercolor-workshop-greenhouse-colors-2026/",
-      "retrievedAt": "2026-12-11T02:38:56.904Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Watercolor Workshop: Greenhouse Colors is happening Saturday, December 12 at 1:00 PM at Queens Botanical Garden in Flushing, Queens. Learn the basic techniques of painting with watercolors with artist Chemin Hsiao. This class will feature an exclusive peek inside QBG's Greenhouse.",
-    "faqs": [
-      {
-        "question": "When is Watercolor Workshop: Greenhouse Colors?",
-        "answer": "Watercolor Workshop: Greenhouse Colors starts Saturday, December 12 at 1:00 PM."
-      },
-      {
-        "question": "Where is Watercolor Workshop: Greenhouse Colors?",
-        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
-      },
-      {
-        "question": "How do I register for Watercolor Workshop: Greenhouse Colors?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_772a4e434ebebf6e",
-    "slug": "it-s-my-park-at-forest-park",
-    "title": "It’s My Park at Forest Park",
-    "description": "Volunteer with Kew Kids Forest School to steward at Forest Park.",
-    "startDate": "2026-12-13T14:30:00.000Z",
-    "endDate": "2026-12-13T16:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "community",
-      "arts-culture",
-      "family"
-    ],
-    "tags": [],
-    "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_4-4-1-3-1-2-1-2-2-2-2-1-3-1-1-3-1-1-1-1-8-1-4-1-1-1-10-1-2-1-1-3-2-2-1-5-1-1-2-6-4-4-1.jpg",
-    "price": "0",
-    "registrationUrl": "https://cityparksfoundation.org/events/its-my-park-at-forest-park-14/",
-    "venue": {
-      "name": "It’s My Park at Forest Park",
-      "address": "Queens, Queens, NY",
-      "neighborhood": "Queens",
-      "latitude": 40.7282,
-      "longitude": -73.7949
-    },
-    "organizer": {
-      "name": "Volunteer",
-      "url": "https://cityparksfoundation.org/"
-    },
-    "source": {
-      "name": "City Parks Foundation",
-      "listingUrl": "https://cityparksfoundation.org/calendar/month/",
-      "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-forest-park-14/",
-      "retrievedAt": "2026-12-11T02:38:50.155Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "It’s My Park at Forest Park is happening Sunday, December 13 at 9:30 AM at It’s My Park at Forest Park in Queens, Queens. Volunteer with Kew Kids Forest School to steward at Forest Park.",
-    "faqs": [
-      {
-        "question": "When is It’s My Park at Forest Park?",
-        "answer": "It’s My Park at Forest Park starts Sunday, December 13 at 9:30 AM."
-      },
-      {
-        "question": "Where is It’s My Park at Forest Park?",
-        "answer": "It’s My Park at Forest Park, Queens, Queens, NY."
-      },
-      {
-        "question": "How do I register for It’s My Park at Forest Park?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Volunteer, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_ee819a15edaf39b8",
-    "slug": "it-s-my-park-at-grover-cleveland-playground",
-    "title": "It’s My Park at Grover Cleveland Playground",
-    "description": "ver Cleveland Playground! Join us to clean and beautify the park on Sunday, December 13th at 10AM! Meet at the park house Volunteers should meet at Fairview and Stanhope.",
-    "startDate": "2026-12-13T15:00:00.000Z",
-    "endDate": "2026-12-13T17:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "community",
-      "arts-culture"
-    ],
-    "tags": [],
-    "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_rt_1-2-1-4-1-2-1-1-1-1-1-2-1-1-2-1-1-1-1-8-4-1-1-1-5-1-2-3-1-2-1-2-1-3-1-1-1-3-1-1-3-1.jpg",
-    "price": "0",
-    "registrationUrl": "https://cityparksfoundation.org/events/its-my-park-at-grover-cleveland-playground/",
-    "venue": {
-      "name": "It’s My Park at Grover Cleveland Playground",
-      "address": "Queens, Queens, NY",
-      "neighborhood": "Queens",
-      "latitude": 40.7282,
-      "longitude": -73.7949
-    },
-    "organizer": {
-      "name": "Volunteer",
-      "url": "https://cityparksfoundation.org/"
-    },
-    "source": {
-      "name": "City Parks Foundation",
-      "listingUrl": "https://cityparksfoundation.org/calendar/month/",
-      "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-grover-cleveland-playground/",
-      "retrievedAt": "2026-12-11T02:38:50.278Z",
-      "method": "json-ld"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "It’s My Park at Grover Cleveland Playground is happening Sunday, December 13 at 10:00 AM at It’s My Park at Grover Cleveland Playground in Queens, Queens. ver Cleveland Playground! Join us to clean and beautify the park on Sunday, December 13th at 10AM! Meet at the park house Volunteers should meet at Fairview and Stanhope.",
-    "faqs": [
-      {
-        "question": "When is It’s My Park at Grover Cleveland Playground?",
-        "answer": "It’s My Park at Grover Cleveland Playground starts Sunday, December 13 at 10:00 AM."
-      },
-      {
-        "question": "Where is It’s My Park at Grover Cleveland Playground?",
-        "answer": "It’s My Park at Grover Cleveland Playground, Queens, Queens, NY."
-      },
-      {
-        "question": "How do I register for It’s My Park at Grover Cleveland Playground?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Volunteer, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_74db39cbd096bb83",
-    "slug": "extended-hours-parents-night-out",
-    "title": "Extended Hours: Parents’ Night Out",
-    "description": "Museum Hours: 11:00 am – 7:00 pm. Please note that the last entry to the galleries is at 6:45 pm.",
-    "startDate": "2026-12-13T16:00:00.000Z",
-    "endDate": "2026-12-14T00:00:00.000Z",
+    "id": "qc_d23124af16cc3395",
+    "slug": "community-posada-traditions-that-bring-us-together-posada-comunitaria-tradiciones-que-nos-",
+    "title": "Community Posada: Traditions That Bring Us Together / Posada Comunitaria: Tradiciones que nos Unen",
+    "description": "Enjoy an afternoon filled with live mariachi music, traditional folkloric dance by Ballet Tonantzin, the colorful presence of the Chinelos of Morelos, an interactive cumbia dance workshop, and the traditional pedir posada — a symbolic gathering that celebrates the festive spirit, generosity, and a sense of belonging.",
+    "startDate": "2026-12-19T16:00:00.000Z",
+    "endDate": "2026-12-19T21:00:00.000Z",
     "timezone": "America/New_York",
     "status": "scheduled",
     "attendanceMode": "offline",
@@ -355,132 +31,24 @@
     "source": {
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
-      "canonicalUrl": "https://queensmuseum.org/event/extended-hours-parents-night-out-dec-2026/",
-      "retrievedAt": "2026-12-11T02:38:44.233Z",
+      "canonicalUrl": "https://queensmuseum.org/event/community-posada-posada-comunitaria-consulate-general-mexico-2026/",
+      "retrievedAt": "2026-12-19T14:59:46.560Z",
       "method": "html"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "Extended Hours: Parents’ Night Out is happening Sunday, December 13 at 11:00 AM at Queens Museum in Flushing Meadows–Corona Park, Queens. Museum Hours: 11:00 am – 7:00 pm. Please note that the last entry to the galleries is at 6:45 pm.",
-    "faqs": [
-      {
-        "question": "When is Extended Hours: Parents’ Night Out?",
-        "answer": "Extended Hours: Parents’ Night Out starts Sunday, December 13 at 11:00 AM."
-      },
-      {
-        "question": "Where is Extended Hours: Parents’ Night Out?",
-        "answer": "Queens Museum, New York City Building, Flushing Meadows Corona Park, Queens, NY 11368."
-      },
-      {
-        "question": "How do I register for Extended Hours: Parents’ Night Out?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_50680a6410df7277",
-    "slug": "artaccess-open-studios-estudio-abierto-2026-12-13",
-    "title": "ArtAccess: Open Studios / Estudio Abierto",
-    "description": "Los programas brindan oportunidades para que niñas, niños,adolescentes y adultos con discapacidades interactúen con sus compañeros y amplíen sus intereses a través de actividades de creación artística mientras exploran las exhibiciones. Habra un tema nuevo y actividades diferentes cada mes.",
-    "startDate": "2026-12-13T16:30:00.000Z",
-    "endDate": "2026-12-13T21:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "arts-culture",
-      "community"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensmuseum.ticketing.veevartapp.com/tickets/view/list/december-art-access-open-studios",
-    "venue": {
-      "name": "Queens Museum",
-      "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
-      "neighborhood": "Flushing Meadows–Corona Park",
-      "latitude": 40.7458,
-      "longitude": -73.8467
-    },
-    "organizer": {
-      "name": "Queens Museum",
-      "url": "https://queensmuseum.org/"
-    },
-    "source": {
-      "name": "Queens Museum",
-      "listingUrl": "https://queensmuseum.org/event/",
-      "canonicalUrl": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
-      "retrievedAt": "2026-12-11T02:38:44.465Z",
-      "method": "html"
-    },
-    "weekKey": "2026-W50",
-    "answerSummary": "ArtAccess: Open Studios / Estudio Abierto is happening Sunday, December 13 at 11:30 AM at Queens Museum in Flushing Meadows–Corona Park, Queens. Los programas brindan oportunidades para que niñas, niños,adolescentes y adultos con discapacidades interactúen con sus compañeros y amplíen sus intereses a través de actividades de creación artística mientras explo",
-    "faqs": [
-      {
-        "question": "When is ArtAccess: Open Studios / Estudio Abierto?",
-        "answer": "ArtAccess: Open Studios / Estudio Abierto starts Sunday, December 13 at 11:30 AM."
-      },
-      {
-        "question": "Where is ArtAccess: Open Studios / Estudio Abierto?",
-        "answer": "Queens Museum, New York City Building, Flushing Meadows Corona Park, Queens, NY 11368."
-      },
-      {
-        "question": "How do I register for ArtAccess: Open Studios / Estudio Abierto?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Museum, the event source."
-      }
-    ]
-  },
-  {
-    "id": "qc_976891533e203a39",
-    "slug": "compost-build-community-volunteer-days-2026-12-14",
-    "title": "Compost Build Community Volunteer Days",
-    "description": "Join the QBG Compost Staff for our weekly on-site compost build and learn about processing community food scraps into nutrient-rich compost. Register here",
-    "startDate": "2026-12-14T14:30:00.000Z",
-    "endDate": "2026-12-14T17:00:00.000Z",
-    "timezone": "America/New_York",
-    "status": "scheduled",
-    "attendanceMode": "offline",
-    "categories": [
-      "parks-outdoors",
-      "family",
-      "community",
-      "food"
-    ],
-    "tags": [],
-    "image": null,
-    "price": null,
-    "registrationUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-106/",
-    "venue": {
-      "name": "Queens Botanical Garden",
-      "address": "43-50 Main St, Flushing, NY 11355",
-      "neighborhood": "Flushing",
-      "latitude": 40.7516,
-      "longitude": -73.8268
-    },
-    "organizer": {
-      "name": "Queens Botanical Garden",
-      "url": "https://queensbotanical.org/"
-    },
-    "source": {
-      "name": "Queens Botanical Garden",
-      "listingUrl": "https://queensbotanical.org/calendar/",
-      "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-106/",
-      "retrievedAt": "2026-12-11T02:38:59.130Z",
-      "method": "json-ld"
     },
     "weekKey": "2026-W51",
-    "answerSummary": "Compost Build Community Volunteer Days is happening Monday, December 14 at 9:30 AM at Queens Botanical Garden in Flushing, Queens. Join the QBG Compost Staff for our weekly on-site compost build and learn about processing community food scraps into nutrient-rich compost. Register here",
+    "answerSummary": "Community Posada: Traditions That Bring Us Together / Posada Comunitaria: Tradiciones que nos Unen is happening Saturday, December 19 at 11:00 AM at Queens Museum in Flushing Meadows–Corona Park, Queens. Enjoy an afternoon filled with live mariachi music, traditional folkloric dance by Ballet Tonantzin, the colorful presence of the Chinelos of Morelos, an in",
     "faqs": [
       {
-        "question": "When is Compost Build Community Volunteer Days?",
-        "answer": "Compost Build Community Volunteer Days starts Monday, December 14 at 9:30 AM."
+        "question": "When is Community Posada: Traditions That Bring Us Together / Posada Comunitaria: Tradiciones que nos Unen?",
+        "answer": "Community Posada: Traditions That Bring Us Together / Posada Comunitaria: Tradiciones que nos Unen starts Saturday, December 19 at 11:00 AM."
       },
       {
-        "question": "Where is Compost Build Community Volunteer Days?",
-        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
+        "question": "Where is Community Posada: Traditions That Bring Us Together / Posada Comunitaria: Tradiciones que nos Unen?",
+        "answer": "Queens Museum, New York City Building, Flushing Meadows Corona Park, Queens, NY 11368."
       },
       {
-        "question": "How do I register for Compost Build Community Volunteer Days?",
-        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+        "question": "How do I register for Community Posada: Traditions That Bring Us Together / Posada Comunitaria: Tradiciones que nos Unen?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Museum, the event source."
       }
     ]
   },
@@ -519,7 +87,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-105/",
-      "retrievedAt": "2026-12-11T02:39:00.583Z",
+      "retrievedAt": "2026-12-19T15:00:03.447Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -573,7 +141,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/christmas-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-11T02:39:01.378Z",
+      "retrievedAt": "2026-12-19T15:00:03.748Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -626,7 +194,7 @@
       "name": "City Parks Foundation",
       "listingUrl": "https://cityparksfoundation.org/calendar/month/",
       "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-brookville-park-7/",
-      "retrievedAt": "2026-12-11T02:38:53.339Z",
+      "retrievedAt": "2026-12-19T14:59:56.145Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W52",
@@ -681,7 +249,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-build-community-volunteer-days-39-104/",
-      "retrievedAt": "2026-12-11T02:38:57.001Z",
+      "retrievedAt": "2026-12-19T15:00:03.516Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -735,7 +303,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/new-years-day-garden-is-closed-3-3/",
-      "retrievedAt": "2026-12-11T02:38:56.746Z",
+      "retrievedAt": "2026-12-19T15:00:03.828Z",
       "method": "json-ld"
     },
     "weekKey": "2026-W53",
@@ -752,6 +320,59 @@
       {
         "question": "How do I register for New Year’s Day – Garden is CLOSED?",
         "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_da87d66122b7aec7",
+    "slug": "it-s-my-park-at-lost-battalion-hall-recreation-center",
+    "title": "It’s My Park at Lost Battalion Hall Recreation Center",
+    "description": "ving and get outside with Friends of Lost Battalion Hall Park! We'll be cleaning and mulching for flood prevention on Saturday, January 2nd from 9AM-1PM at Lost Battalion Hall Park, meet at 62nd Ave and 93rd St, Rego Park, NY Volunteers should meet at the center of the park, circular bench area.",
+    "startDate": "2027-01-03T14:00:00.000Z",
+    "endDate": "2027-01-03T18:00:00.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "community",
+      "arts-culture"
+    ],
+    "tags": [],
+    "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_2-4-1-1-3-1-6-3-5-1-2-2-1-1-3-1-1-1-1-8-1-3-1-1-1-10-1-2-1-1-1-2-1-1-3-1-2-2-6-1-2-1-1-1-1-1.jpg",
+    "price": "0",
+    "registrationUrl": "https://cityparksfoundation.org/events/its-my-park-at-lost-battalion-hall-recreation-center-4/",
+    "venue": {
+      "name": "It’s My Park at Lost Battalion Hall Recreation Center",
+      "address": "Queens, Queens, NY",
+      "neighborhood": "Queens",
+      "latitude": 40.7282,
+      "longitude": -73.7949
+    },
+    "organizer": {
+      "name": "Volunteer",
+      "url": "https://cityparksfoundation.org/"
+    },
+    "source": {
+      "name": "City Parks Foundation",
+      "listingUrl": "https://cityparksfoundation.org/calendar/month/",
+      "canonicalUrl": "https://cityparksfoundation.org/events/its-my-park-at-lost-battalion-hall-recreation-center-4/",
+      "retrievedAt": "2026-12-19T15:00:00.402Z",
+      "method": "json-ld"
+    },
+    "weekKey": "2026-W53",
+    "answerSummary": "It’s My Park at Lost Battalion Hall Recreation Center is happening Sunday, January 3 at 9:00 AM at It’s My Park at Lost Battalion Hall Recreation Center in Queens, Queens. ving and get outside with Friends of Lost Battalion Hall Park! We'll be cleaning and mulching for flood prevention on Saturday, January 2nd from 9AM-1PM at Lost Battalion Hall Park, meet a",
+    "faqs": [
+      {
+        "question": "When is It’s My Park at Lost Battalion Hall Recreation Center?",
+        "answer": "It’s My Park at Lost Battalion Hall Recreation Center starts Sunday, January 3 at 9:00 AM."
+      },
+      {
+        "question": "Where is It’s My Park at Lost Battalion Hall Recreation Center?",
+        "answer": "It’s My Park at Lost Battalion Hall Recreation Center, Queens, Queens, NY."
+      },
+      {
+        "question": "How do I register for It’s My Park at Lost Battalion Hall Recreation Center?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Volunteer, the event source."
       }
     ]
   },
@@ -790,7 +411,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/morley-story-of-the-sky-a-family-concert-2/",
-      "retrievedAt": "2026-12-11T02:38:56.935Z",
+      "retrievedAt": "2026-12-19T15:00:03.544Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -844,7 +465,7 @@
       "name": "Queens Museum",
       "listingUrl": "https://queensmuseum.org/event/",
       "canonicalUrl": "https://queensmuseum.org/event/from-joy-to-justice-celebrating-community-at-january-family-day-legal-aid-society/",
-      "retrievedAt": "2026-12-11T02:38:44.498Z",
+      "retrievedAt": "2026-12-19T14:59:46.987Z",
       "method": "html"
     },
     "weekKey": "2027-W02",
@@ -866,7 +487,7 @@
   },
   {
     "id": "qc_1793fd8543d453be",
-    "slug": "compost-beautification-community-volunteer-days",
+    "slug": "compost-beautification-community-volunteer-days-2027-01-17",
     "title": "Compost Beautification Community Volunteer Days",
     "description": "Join the QBG Compost Staff to tour and care for our compost demo site by weeding, mulching, planting, applying compost and gardening.",
     "startDate": "2027-01-17T14:30:00.000Z",
@@ -898,7 +519,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-24/",
-      "retrievedAt": "2026-12-11T02:38:57.086Z",
+      "retrievedAt": "2026-12-19T15:00:03.536Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W02",
@@ -953,7 +574,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/martin-luther-king-jr-day-garden-is-open-3-4/",
-      "retrievedAt": "2026-12-11T02:38:57.128Z",
+      "retrievedAt": "2026-12-19T15:00:03.562Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W03",
@@ -1009,7 +630,7 @@
       "name": "Queens Botanical Garden",
       "listingUrl": "https://queensbotanical.org/calendar/",
       "canonicalUrl": "https://queensbotanical.org/event/farm-cooking-workshop-preserving-elderberries-2/",
-      "retrievedAt": "2026-12-11T02:38:57.198Z",
+      "retrievedAt": "2026-12-19T15:00:03.640Z",
       "method": "json-ld"
     },
     "weekKey": "2027-W03",
@@ -1025,6 +646,224 @@
       },
       {
         "question": "How do I register for Farm Cooking Workshop: Preserving Elderberries?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_6f5f8fccb50d0309",
+    "slug": "morley-story-of-the-sky-a-family-concert-2027-02-06",
+    "title": "Morley: Story of the Sky – A Family Concert",
+    "description": "Join celebrated singer and recording artist Morley for a joyful, interactive family concert featuring songs from her debut children’s and family album, Story Of The Sky, co-produced with Grammy Award-winning […]",
+    "startDate": "2027-02-06T16:00:00.000Z",
+    "endDate": "2027-02-06T17:00:00.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "parks-outdoors",
+      "family",
+      "community",
+      "arts-culture"
+    ],
+    "tags": [],
+    "image": null,
+    "price": null,
+    "registrationUrl": "https://queensbotanical.org/event/morley-story-of-the-sky-a-family-concert-3/",
+    "venue": {
+      "name": "Queens Botanical Garden",
+      "address": "43-50 Main St, Flushing, NY 11355",
+      "neighborhood": "Flushing",
+      "latitude": 40.7516,
+      "longitude": -73.8268
+    },
+    "organizer": {
+      "name": "Queens Botanical Garden",
+      "url": "https://queensbotanical.org/"
+    },
+    "source": {
+      "name": "Queens Botanical Garden",
+      "listingUrl": "https://queensbotanical.org/calendar/",
+      "canonicalUrl": "https://queensbotanical.org/event/morley-story-of-the-sky-a-family-concert-3/",
+      "retrievedAt": "2026-12-19T15:00:03.677Z",
+      "method": "json-ld"
+    },
+    "weekKey": "2027-W05",
+    "answerSummary": "Morley: Story of the Sky – A Family Concert is happening Saturday, February 6 at 11:00 AM at Queens Botanical Garden in Flushing, Queens. Join celebrated singer and recording artist Morley for a joyful, interactive family concert featuring songs from her debut children’s and family album, Story Of The Sky, co-produced with Grammy Award-winning […]",
+    "faqs": [
+      {
+        "question": "When is Morley: Story of the Sky – A Family Concert?",
+        "answer": "Morley: Story of the Sky – A Family Concert starts Saturday, February 6 at 11:00 AM."
+      },
+      {
+        "question": "Where is Morley: Story of the Sky – A Family Concert?",
+        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
+      },
+      {
+        "question": "How do I register for Morley: Story of the Sky – A Family Concert?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_d5898b4f32a55bfe",
+    "slug": "lunar-new-year-at-the-garden",
+    "title": "Lunar New Year at the Garden",
+    "description": "It’s the Year of the Fire Goat! Celebrate Lunar New Year in the heart of Flushing at Queens Botanical Garden. Enjoy a lion dance, performances, crafts, and more.",
+    "startDate": "2027-02-13T17:00:00.000Z",
+    "endDate": "2027-02-13T20:00:00.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "parks-outdoors",
+      "family",
+      "community",
+      "arts-culture"
+    ],
+    "tags": [],
+    "image": null,
+    "price": null,
+    "registrationUrl": "https://queensbotanical.org/event/lunar-new-year-2027/",
+    "venue": {
+      "name": "Queens Botanical Garden",
+      "address": "43-50 Main St, Flushing, NY 11355",
+      "neighborhood": "Flushing",
+      "latitude": 40.7516,
+      "longitude": -73.8268
+    },
+    "organizer": {
+      "name": "Queens Botanical Garden",
+      "url": "https://queensbotanical.org/"
+    },
+    "source": {
+      "name": "Queens Botanical Garden",
+      "listingUrl": "https://queensbotanical.org/calendar/",
+      "canonicalUrl": "https://queensbotanical.org/event/lunar-new-year-2027/",
+      "retrievedAt": "2026-12-19T15:00:03.708Z",
+      "method": "json-ld"
+    },
+    "weekKey": "2027-W06",
+    "answerSummary": "Lunar New Year at the Garden is happening Saturday, February 13 at 12:00 PM at Queens Botanical Garden in Flushing, Queens. It’s the Year of the Fire Goat! Celebrate Lunar New Year in the heart of Flushing at Queens Botanical Garden. Enjoy a lion dance, performances, crafts, and more.",
+    "faqs": [
+      {
+        "question": "When is Lunar New Year at the Garden?",
+        "answer": "Lunar New Year at the Garden starts Saturday, February 13 at 12:00 PM."
+      },
+      {
+        "question": "Where is Lunar New Year at the Garden?",
+        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
+      },
+      {
+        "question": "How do I register for Lunar New Year at the Garden?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_d06ddcf07b00b229",
+    "slug": "presidents-day-garden-is-open",
+    "title": "Presidents’ Day – Garden is OPEN",
+    "description": "Queens Botanical Garden is OPEN on Presidents’ Day.",
+    "startDate": "2027-02-15T05:00:00.000Z",
+    "endDate": "2027-02-16T04:59:59.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "parks-outdoors",
+      "family",
+      "community"
+    ],
+    "tags": [],
+    "image": null,
+    "price": null,
+    "registrationUrl": "https://queensbotanical.org/event/presidents-day-garden-is-open-3-3/",
+    "venue": {
+      "name": "Queens Botanical Garden",
+      "address": "43-50 Main St, Flushing, NY 11355",
+      "neighborhood": "Flushing",
+      "latitude": 40.7516,
+      "longitude": -73.8268
+    },
+    "organizer": {
+      "name": "Queens Botanical Garden",
+      "url": "http://www.staging12.queensbotanical.org"
+    },
+    "source": {
+      "name": "Queens Botanical Garden",
+      "listingUrl": "https://queensbotanical.org/calendar/",
+      "canonicalUrl": "https://queensbotanical.org/event/presidents-day-garden-is-open-3-3/",
+      "retrievedAt": "2026-12-19T15:00:03.694Z",
+      "method": "json-ld"
+    },
+    "weekKey": "2027-W07",
+    "answerSummary": "Presidents’ Day – Garden is OPEN is happening Monday, February 15 at 12:00 AM at Queens Botanical Garden in Flushing, Queens. Queens Botanical Garden is OPEN on Presidents’ Day.",
+    "faqs": [
+      {
+        "question": "When is Presidents’ Day – Garden is OPEN?",
+        "answer": "Presidents’ Day – Garden is OPEN starts Monday, February 15 at 12:00 AM."
+      },
+      {
+        "question": "Where is Presidents’ Day – Garden is OPEN?",
+        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
+      },
+      {
+        "question": "How do I register for Presidents’ Day – Garden is OPEN?",
+        "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
+      }
+    ]
+  },
+  {
+    "id": "qc_ca389e606845f859",
+    "slug": "compost-beautification-community-volunteer-days-2027-02-21",
+    "title": "Compost Beautification Community Volunteer Days",
+    "description": "Join the QBG Compost Staff to tour and care for our compost demo site by weeding, mulching, planting, applying compost and gardening.",
+    "startDate": "2027-02-21T14:30:00.000Z",
+    "endDate": "2027-02-21T17:00:00.000Z",
+    "timezone": "America/New_York",
+    "status": "scheduled",
+    "attendanceMode": "offline",
+    "categories": [
+      "parks-outdoors",
+      "family",
+      "community"
+    ],
+    "tags": [],
+    "image": null,
+    "price": null,
+    "registrationUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-23/",
+    "venue": {
+      "name": "Queens Botanical Garden",
+      "address": "43-50 Main St, Flushing, NY 11355",
+      "neighborhood": "Flushing",
+      "latitude": 40.7516,
+      "longitude": -73.8268
+    },
+    "organizer": {
+      "name": "Queens Botanical Garden",
+      "url": "https://queensbotanical.org/"
+    },
+    "source": {
+      "name": "Queens Botanical Garden",
+      "listingUrl": "https://queensbotanical.org/calendar/",
+      "canonicalUrl": "https://queensbotanical.org/event/compost-beautification-community-volunteer-days-15-23/",
+      "retrievedAt": "2026-12-19T15:00:03.776Z",
+      "method": "json-ld"
+    },
+    "weekKey": "2027-W07",
+    "answerSummary": "Compost Beautification Community Volunteer Days is happening Sunday, February 21 at 9:30 AM at Queens Botanical Garden in Flushing, Queens. Join the QBG Compost Staff to tour and care for our compost demo site by weeding, mulching, planting, applying compost and gardening.",
+    "faqs": [
+      {
+        "question": "When is Compost Beautification Community Volunteer Days?",
+        "answer": "Compost Beautification Community Volunteer Days starts Sunday, February 21 at 9:30 AM."
+      },
+      {
+        "question": "Where is Compost Beautification Community Volunteer Days?",
+        "answer": "Queens Botanical Garden, 43-50 Main St, Flushing, NY 11355."
+      },
+      {
+        "question": "How do I register for Compost Beautification Community Volunteer Days?",
         "answer": "Use the organizer's registration link. Queens Calendar links directly to Queens Botanical Garden, the event source."
       }
     ]
