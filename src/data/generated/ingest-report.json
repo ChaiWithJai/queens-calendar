@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:16:34.909Z",
+  "generatedAt": "2026-12-27T16:12:25.329Z",
   "catalogStatus": "fresh",
   "sources": [
     {
@@ -7,31 +7,31 @@
       "name": "Queens Museum",
       "status": "ok",
       "discovered": 20,
-      "accepted": 2,
-      "rejected": 18,
+      "accepted": 6,
+      "rejected": 14,
       "rejections": [
         {
-          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
-          "reasons": [
-            "outside rolling publication window (2026-12-13T16:30:00.000Z)"
-          ]
-        },
-        {
-          "link": "https://queensmuseum.org/event/day-without-art-2026-seeds-in-a-dying-colony/",
-          "reasons": [
-            "outside rolling publication window (2026-12-06T16:30:00.000Z)"
-          ]
-        },
-        {
-          "link": "https://queensmuseum.org/event/world-aids-day-intervention-interpretation-station-2026/",
+          "link": "https://queensmuseum.org/event/winter-camp-2027/",
           "reasons": [
             "could not extract title/date from page"
           ]
         },
         {
-          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-november-15-2026/",
+          "link": "https://queensmuseum.org/event/community-posada-posada-comunitaria-consulate-general-mexico-2026/",
           "reasons": [
-            "outside rolling publication window (2026-11-15T15:30:00.000Z)"
+            "outside rolling publication window (2026-12-19T16:00:00.000Z)"
+          ]
+        },
+        {
+          "link": "https://queensmuseum.org/event/extended-hours-parents-night-out-dec-2026/",
+          "reasons": [
+            "outside rolling publication window (2026-12-13T16:00:00.000Z)"
+          ]
+        },
+        {
+          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
+          "reasons": [
+            "outside rolling publication window (2026-12-13T16:30:00.000Z)"
           ]
         },
         {
@@ -41,37 +41,19 @@
           ]
         }
       ],
-      "errors": [
-        "https://queensmuseum.org/event/extended-hours-parents-night-out-dec-2026/: HTTP 502",
-        "https://queensmuseum.org/event/day-of-the-dead-celebration-crossing-dreams-celebracion-de-dia-de-muertos-cruzando-ensuenos-2026/: HTTP 502",
-        "https://queensmuseum.org/event/october-family-day-artmaking-workshops-featuring-woody-guthries-song-to-grow-on-performance/: HTTP 502",
-        "https://queensmuseum.org/event/guardians-of-flushing-bays-saturbay-celebration/: HTTP 502",
-        "https://queensmuseum.org/event/celebrating-hidden-altars-of-grief-and-remembrance-celebrando-altares-ocultos-de-duelo-y-memoria/: The operation was aborted due to timeout"
-      ],
-      "durationMs": 20656
+      "errors": [],
+      "durationMs": 726
     },
     {
       "id": "city-parks-foundation",
       "name": "City Parks Foundation",
       "status": "ok",
       "discovered": 38,
-      "accepted": 2,
-      "rejected": 36,
+      "accepted": 1,
+      "rejected": 37,
       "rejections": [
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-39/",
-          "reasons": [
-            "could not extract title/date from page"
-          ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
-          "reasons": [
-            "outside rolling publication window (2026-12-05T14:00:00.000Z)"
-          ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-ewen-park-31/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-seth-low-playground-bealin-square-50/",
           "reasons": [
             "could not extract title/date from page"
           ]
@@ -83,14 +65,26 @@
           ]
         },
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-seth-low-playground-bealin-square-50/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-39/",
           "reasons": [
             "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-franz-sigel-park-11/",
+          "reasons": [
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
+          "reasons": [
+            "outside rolling publication window (2026-12-05T14:00:00.000Z)"
           ]
         }
       ],
       "errors": [],
-      "durationMs": 12025
+      "durationMs": 8797
     },
     {
       "id": "museum-moving-image",
@@ -103,7 +97,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "durationMs": 105
+      "durationMs": 70
     },
     {
       "id": "queens-public-library",
@@ -116,7 +110,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 304
+      "durationMs": 241
     },
     {
       "id": "flushing-town-hall",
@@ -129,7 +123,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 549
+      "durationMs": 609
     },
     {
       "id": "queens-botanical-garden",
@@ -140,7 +134,7 @@
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 877
+      "durationMs": 826
     },
     {
       "id": "noguchi-museum",
@@ -153,7 +147,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "durationMs": 54
+      "durationMs": 69
     },
     {
       "id": "socrates-sculpture-park",
@@ -166,7 +160,7 @@
       "errors": [
         "HTTP 404"
       ],
-      "durationMs": 16983
+      "durationMs": 360
     },
     {
       "id": "queens-theatre",
@@ -179,13 +173,13 @@
       "errors": [
         "fetch failed"
       ],
-      "durationMs": 3652
+      "durationMs": 4040
     }
   ],
   "totals": {
     "discovered": 70,
-    "accepted": 16,
-    "published": 16,
-    "rejected": 54
+    "accepted": 19,
+    "published": 19,
+    "rejected": 51
   }
 }
