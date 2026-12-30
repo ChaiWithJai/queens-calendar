@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:17:24.020Z",
+  "generatedAt": "2026-12-30T17:01:34.857Z",
   "catalogStatus": "fresh",
   "sources": [
     {
@@ -29,9 +29,9 @@
           ]
         },
         {
-          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-13-2026/",
+          "link": "https://queensmuseum.org/event/artaccess-open-studios-estudio-abierto-dec-12-2026/",
           "reasons": [
-            "outside rolling publication window (2026-12-13T16:30:00.000Z)"
+            "outside rolling publication window (2026-12-12T16:30:00.000Z)"
           ]
         },
         {
@@ -42,7 +42,7 @@
         }
       ],
       "errors": [],
-      "durationMs": 1354
+      "durationMs": 4840
     },
     {
       "id": "city-parks-foundation",
@@ -53,15 +53,9 @@
       "rejected": 37,
       "rejections": [
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-39/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
           "reasons": [
-            "could not extract title/date from page"
-          ]
-        },
-        {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-franz-sigel-park-11/",
-          "reasons": [
-            "could not extract title/date from page"
+            "outside rolling publication window (2026-12-05T14:00:00.000Z)"
           ]
         },
         {
@@ -77,14 +71,20 @@
           ]
         },
         {
-          "link": "https://cityparksfoundation.org/events/its-my-park-at-moore-homestead-playground-4/",
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-ewen-park-31/",
           "reasons": [
-            "outside rolling publication window (2026-12-05T14:00:00.000Z)"
+            "could not extract title/date from page"
+          ]
+        },
+        {
+          "link": "https://cityparksfoundation.org/events/its-my-park-at-seth-low-playground-bealin-square-49/",
+          "reasons": [
+            "could not extract title/date from page"
           ]
         }
       ],
       "errors": [],
-      "durationMs": 12637
+      "durationMs": 8239
     },
     {
       "id": "museum-moving-image",
@@ -97,7 +97,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "durationMs": 99
+      "durationMs": 55
     },
     {
       "id": "queens-public-library",
@@ -110,7 +110,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 249
+      "durationMs": 253
     },
     {
       "id": "flushing-town-hall",
@@ -123,7 +123,7 @@
       "errors": [
         "No matching event detail links discovered"
       ],
-      "durationMs": 521
+      "durationMs": 563
     },
     {
       "id": "queens-botanical-garden",
@@ -134,7 +134,7 @@
       "rejected": 0,
       "rejections": [],
       "errors": [],
-      "durationMs": 869
+      "durationMs": 570
     },
     {
       "id": "noguchi-museum",
@@ -147,7 +147,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "durationMs": 174
+      "durationMs": 41
     },
     {
       "id": "socrates-sculpture-park",
@@ -160,7 +160,7 @@
       "errors": [
         "HTTP 404"
       ],
-      "durationMs": 521
+      "durationMs": 405
     },
     {
       "id": "queens-theatre",
@@ -173,7 +173,7 @@
       "errors": [
         "fetch failed"
       ],
-      "durationMs": 5250
+      "durationMs": 3581
     }
   ],
   "totals": {
